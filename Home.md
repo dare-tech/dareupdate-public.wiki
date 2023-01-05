@@ -5,3 +5,5 @@ The wikis included are intended for DARE Update customers and provide an overvie
 DARE Update is MDM agnostic, however as a minimum you need to be able to deploy PKG files as well as custom configuration profiles via your MDM. Throughout the wikis we will be using Jamf Pro for the deployment and configuration, but the same logic can be applied with other MDMs.
 
 Please note that DARE Update requires a customer specific license from DARE Technology Ltd. If you do not yet have a license, please contact us at hello@dare.tech to get started.
+
+![DAREUpdate](https://user-images.githubusercontent.com/67438911/210833123-d618b75a-0309-431b-b43e-67efd07c771a.png)
