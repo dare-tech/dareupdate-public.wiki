@@ -1,4 +1,4 @@
-DARE Update's purpose is to deliver third party macOS Application updates as quickly as possible with minimal impact on the end user.
+DARE Update's purpose is to deliver automated third party macOS Application updates as quickly as possible with minimal impact on the end user.
 
 The wikis included are intended for DARE Update customers and provide an overview on how to configure and manage DARE Update going forward.
 
