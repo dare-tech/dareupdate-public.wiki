@@ -4,7 +4,7 @@ DARE Update's purpose is to deliver automated third party macOS Application upda
 
 The wikis included are intended for DARE Update customers and provide an overview on how to configure and manage DARE Update going forward.
 
-DARE Update is MDM agnostic, however as a minimum you need to be able to deploy PKG files as well as custom configuration profiles via your MDM. Throughout the wikis we will be using Jamf Pro for the deployment and configuration, but the same logic can be applied with other MDMs.
+DARE Update is MDM agnostic, however as a minimum you need to be able to deploy PKG files as well as custom configuration profiles via your MDM. Throughout the wikis we will be using Jamf Pro for the deployment and configuration, but the same logic can be applied with other MDMs with the same capabilities.
 
 <br>
 <br>
