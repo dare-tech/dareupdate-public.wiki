@@ -50,6 +50,36 @@ This stores your customer-specific access keys for DARE Update. Without this pro
 8. Click **Scope** and add in your desired scope target for DARE Update, then click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/211071430-7e0b2cff-b698-4b94-a786-c69e658ab0dc.png)
 
-## macOS 13 - Pre-Approve DARE Update Login Items<br>
+## Pre-Approve Login Items Profile
+
+As of macOS 13 (Ventura), users have the option to disable launch agents and daemons via the Login Items option in System Settings. DARE Update uses various Launch Agents and Daemons that need to be enabled in order to function. This profile ensures that the option to disable the DARE Update launch agents and daemons is greyed out to the user within the Login Items setting.
+
+**Deploying the Login Items Profile**
+
+_Note: If you already have a Smart Computer Group in Jamf Pro which defines macOS 13 and higher computers, skip to step 5_
+
+1. In Jamf Pro, navigate to **Computers > Smart Computer Groups** and click **New**
+
+2. Enter a relevant Display Name, e.g., "macOS 13+ Computers", then click **Criteria**<br><br>
+![image](https://user-images.githubusercontent.com/67438911/211078903-efb199ed-676b-4c62-89a2-1d3641ad6602.png)
+
+3. Click **Add**, then click **Show Advanced Criteria**, locate the **Operating System Version** criteria and click **Choose**
+
+4. Change the Operator to **greater than or equal** and set the value as **13.0**, then click **Save**
+![image](https://user-images.githubusercontent.com/67438911/211079809-ccfdab07-be9c-4128-86b8-4960fb2d82c6.png)
+
+5. In Jamf Pro, navigate to **Computers > Configuration Profiles** and click **Upload**<br><br>
+![image](https://user-images.githubusercontent.com/67438911/211052910-3a3543d7-ca07-43d3-8a77-ff567495d6dc.png)
+
+6. Click **Choose File** and navigate to the downloaded Github repository resources. Under the **Configuration Profiles** directory, select the **DARE Update - Pre-Approve Login Items.mobileconfig** file, and click **Upload**<br><br>
+![image](https://user-images.githubusercontent.com/67438911/211075722-73427aa9-e382-499e-a120-2de12648e481.png)
+
+7. Under the general payload, add the profile to the DARE Update category you created previously<br><br>
+![image](https://user-images.githubusercontent.com/67438911/211055745-ad6dc534-fb78-4d1e-aab7-156d14dcc142.png)
+
+8. Click **Scope** and set the scope target as the **macOS 13+ Computers** Smart Computer Group you created previously, then click **Save**<br><br>
+![image](https://user-images.githubusercontent.com/67438911/211082204-16d59253-6b93-47fa-ba0f-401dc700e28d.png)
+
+
 
 
