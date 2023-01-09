@@ -4,4 +4,4 @@
 [Support](https://github.com/dare-tech/dareupdate-public/wiki#support)<br><br>
 # Deploying DARE Update
 [Initial Steps](https://github.com/dare-tech/dareupdate-public/wiki/Deploying-DARE-Update#clone-the-dare-update-repository-locally)<br><br>
-[Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Deploying-DARE-Update#configure-and-upload-configuration-profiles)<br><br>
+[Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)<br><br>
