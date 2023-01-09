@@ -98,5 +98,5 @@ For a full overview of every preference available in this profile, see the Prefe
 
 ***
 
-Next step: 
+Next step: [Extension Attributes](https://github.com/dare-tech/dareupdate-public/wiki/Extension-Attributes)
 
