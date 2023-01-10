@@ -1,4 +1,4 @@
-If Jamf Pro is your MDM, you can utilise the included extension attributes for better visibility of the status of DARE Update across your estate.
+If Jamf Pro is your MDM, you can utilise the included extension attributes for better visibility over the status of DARE Update across your estate.
 
 For more information on Jamf Pro extension attributes, [click here](https://docs.jamf.com/10.42.0/jamf-pro/documentation/Computer_Extension_Attributes.html?hl=attributes).
 
