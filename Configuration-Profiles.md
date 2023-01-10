@@ -88,7 +88,7 @@ For a full overview of every preference available in this profile, see the Prefe
 5. For the preference domain, paste in **com.dare.update.preferences** then click **Add Schema**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/211353260-76e7cc31-dbe3-48be-a583-3135c3100b35.png)
 
-6. Navigate to the downloaded Github repository resources, then to the **Configuration Profiles > JSON Schema** directory, select the **DARE Update - Agent Preferences Schema.json** file and click **Save**<br><br>
+6. Click **Upload**, then navigate to the downloaded Github repository resources, then to the **Configuration Profiles > JSON Schema** directory, select the **DARE Update - Agent Preferences Schema.json** file and click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/211354986-0e139977-d738-4128-a84e-5314fe8e171b.png)
 
 7. Use the Preference Key wiki to configure your desired user experience preferences for scheduled and forced updates
