@@ -63,7 +63,7 @@ All output includes timestamps and logged in user information.
 
 ***
 
-Next step: 
+Next step: [Upload Jamf Pro Scripts](https://github.com/dare-tech/dareupdate-public/wiki/Scripts)
 
 
 
