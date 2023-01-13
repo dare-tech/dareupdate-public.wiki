@@ -32,7 +32,7 @@ This script is to be added to a Jamf Pro policy. The purpose of the script is to
 
 ***
 
-Next Step: 
+**Next Step: [Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)**
 
 
 
