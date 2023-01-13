@@ -26,7 +26,7 @@ To ensure that all DARE Update configuration is organised and grouped together i
 
 ***
 
-Next Step: [Upload Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)
+**Next Step: [Upload Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)**
 
 
 
