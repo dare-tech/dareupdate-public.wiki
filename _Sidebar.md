@@ -1,7 +1,8 @@
 # Home
 [Introduction](https://github.com/dare-tech/dareupdate-public/wiki#introduction)<br><br>
 [Requirements](https://github.com/dare-tech/dareupdate-public/wiki#requirements)<br><br>
-[Support](https://github.com/dare-tech/dareupdate-public/wiki#support)<br><br>
+[Support](https://github.com/dare-tech/dareupdate-public/wiki#support)
+# Features
 # Deploying DARE Update
 [1. Initial Steps](https://github.com/dare-tech/dareupdate-public/wiki/Initial-Deployment-Steps)<br><br>
 [2. Upload Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)<br><br>
@@ -10,3 +11,4 @@
 [5. Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)<br><br>
 [6. Create Smart Computer Groups](https://github.com/dare-tech/dareupdate-public/wiki/Installation-Status-Smart-Group)<br><br>
 [7. Create the Self Service Policy](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy)
+# Managing DARE Update
