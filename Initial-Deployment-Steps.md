@@ -2,7 +2,7 @@
 
 For a successful DARE Update deployment, please carry out each deployment step in the order outlined in these wikis.
 
-Before you get started, please carry out the initial steps outlined below.
+Before you get started, ensure you carry out the initial steps outlined below which are a pre-requisite for the rest of the steps.
 
 ## Clone the DARE Update repository locally
 
