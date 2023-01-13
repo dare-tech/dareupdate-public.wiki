@@ -4,7 +4,7 @@ For a successful DARE Update deployment, please carry out each deployment step i
 
 Before you get started, please carry out the initial steps outlined below.
 
-# Clone the DARE Update repository locally
+## Clone the DARE Update repository locally
 
 All resources required for these setup steps are included in the Github repository, so before you get started ensure you have cloned the repository locally.
 
@@ -15,7 +15,7 @@ All resources required for these setup steps are included in the Github reposito
 2. Click the **<> Code** dropdown and choose your preferred method to clone the repository. If you are unfamiliar with Github, choose the **Download ZIP** option to download the resources in .ZIP format<br>![image](https://user-images.githubusercontent.com/67438911/211322313-23ce6dd5-6570-40eb-834e-301fd0954836.png)
 
 
-# Create DARE Update Categories
+## Create DARE Update Categories
 
 To ensure that all DARE Update configuration is organised and grouped together in your Jamf Pro environment, you first of all need to create a category for DARE Update. You will also need to create an Application Updates category for the Self Service policy to reside in.
 
