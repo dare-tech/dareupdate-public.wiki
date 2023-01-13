@@ -6,4 +6,5 @@
 [1. Initial Steps](https://github.com/dare-tech/dareupdate-public/wiki/Initial-Deployment-Steps)<br><br>
 [2. Upload Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)<br><br>
 [3. Upload Extension Attributes](https://github.com/dare-tech/dareupdate-public/wiki/Extension-Attributes)<br><br>
-[4. Upload Scripts](https://github.com/dare-tech/dareupdate-public/wiki/Scripts)
+[4. Upload Scripts](https://github.com/dare-tech/dareupdate-public/wiki/Scripts)<br><br>
+[5. Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)
