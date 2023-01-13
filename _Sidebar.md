@@ -7,4 +7,5 @@
 [2. Upload Configuration Profiles](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles)<br><br>
 [3. Upload Extension Attributes](https://github.com/dare-tech/dareupdate-public/wiki/Extension-Attributes)<br><br>
 [4. Upload Scripts](https://github.com/dare-tech/dareupdate-public/wiki/Scripts)<br><br>
-[5. Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)
+[5. Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)<br><br>
+[6. Create Smart Computer Groups](https://github.com/dare-tech/dareupdate-public/wiki/Installation-Status-Smart-Group)<br><br>
