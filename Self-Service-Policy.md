@@ -1,8 +1,3 @@
-The final step of the deployment process is to create the required policies within Jamf Pro.
-
-Prior to creating the policies, it is important to create a **Smart Computer Group** which defines computers that have DARE Update installed so that you can ensure the policies are scoped correctly.
-
-
 ## Self Service Application Updates Policy
 
 This policy supplements the scheduled cached update prompts by allowing users to install Application updates on-demand at a time of their convenience.
@@ -35,8 +30,11 @@ This policy supplements the scheduled cached update prompts by allowing users to
 9. Under the Icon section, click **Upload Icon**, then under your downloaded Github repository resources, select the **ApplicationUpdatesIcon.png** file from the **Icons** directory<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212370439-6f2a7813-f19a-4392-910f-ee18bef25a13.png)
 
-10. Select the **Include the policy in the Featured category** if desired, then click **Save**<br><br>
+10. Select the **Include the policy in the Featured category** checkbox if desired, then click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212370832-f1e2762f-8832-436e-b884-c386b160ae69.png)
 
+***
+
+**Next Step: Create the DARE Update Install Policy**
 
 
