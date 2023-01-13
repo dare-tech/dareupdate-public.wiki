@@ -1,6 +1,8 @@
 # Introduction
 
-When deploying DARE Update via your MDM, it is important to do so in the order outlined in these wikis. The configuration profiles must be in place prior to pushing out the installer PKG and launch daemon scripts to ensure that DARE Update has the required information by the time it is installed and running across your estate.
+For a successful DARE Update deployment, please carry out each deployment step in the order outlined in these wikis.
+
+Before you get started, please carry out the initial steps outlined below.
 
 # Clone the DARE Update repository locally
 
