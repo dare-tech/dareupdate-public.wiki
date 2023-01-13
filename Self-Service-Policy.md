@@ -35,6 +35,8 @@ This policy supplements the scheduled cached update prompts by allowing users to
 
 ***
 
-**Next Step: Create the DARE Update Install Policy**
+**Next Step: [Create the DARE Update Install Policy](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer-Policy)**
+
+
 
 
