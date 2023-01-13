@@ -18,6 +18,7 @@ Application Installs
 8. Create the DARE Update Installer Policy
 # Managing DARE Update
 Agent Preferences<br><br>
+Command Line Options<br><br>
 Example Workflows<br><br>
 Updating DARE Update<br><br>
 Troubleshooting<br><br>
