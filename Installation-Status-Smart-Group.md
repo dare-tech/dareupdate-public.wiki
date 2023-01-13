@@ -27,4 +27,4 @@ Before creating any policies, ensure the below Smart Computer Groups are configu
 
 ***
 
-**Next Step: Create Self Service Policy**
+**Next Step: [Create the Self Service policy](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy)**
