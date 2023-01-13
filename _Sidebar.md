@@ -19,4 +19,5 @@ Application Installs
 Agent Preferences<br><br>
 Example Workflows<br><br>
 Updating DARE Update<br><br>
-Troubleshooting
+Troubleshooting<br><br>
+Uninstalling DARE Update
