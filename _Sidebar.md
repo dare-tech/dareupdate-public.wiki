@@ -17,5 +17,6 @@ Application Installs
 [7. Create the Self Service Policy](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy)
 # Managing DARE Update
 Agent Preferences<br><br>
+Example Workflows<br><br>
 Updating DARE Update<br><br>
 Troubleshooting
