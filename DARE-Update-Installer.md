@@ -15,4 +15,4 @@ The next step in the deployment process is to upload the latest version of the D
 
 ***
 
-**Next step: Create Policies**
+**Next step: [Create Smart Computer Groups](https://github.com/dare-tech/dareupdate-public/wiki/Installation-Status-Smart-Group)**
