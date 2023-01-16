@@ -23,4 +23,6 @@ _Note: Before proceeding, ensure you have added the latest [Install or Update sc
 6. Navigate to the **Scope** tab, configure your desired scoping target for the update and click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212705951-16c5c155-1d7b-486c-91b4-bb8165e4ceab.png)<br><br>_Note: The scoping target set above is the most basic target for this type of policy and initiates a one-off patch. If desired, create a [Smart Computer Group](https://docs.jamf.com/10.40.0/jamf-pro/documentation/Smart_Groups.html) which defines computers running a specified vulnerable version of the App, then set the Execution Frequency as **Ongoing** to ensure that the known vulnerability is patched on an ongoing basis_
 
+## User Experience
 
+The below video outlines the user experience of a forced update when the App is in use and needs to quit.
