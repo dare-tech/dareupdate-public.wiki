@@ -5,7 +5,7 @@
 # Features
 [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates)<br><br>
 [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates)<br><br>
-Self Service Updates<br><br>
+[Self Service Updates](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Updates)<br><br>
 Application Installs
 # Deploying DARE Update
 [1. Initial Steps](https://github.com/dare-tech/dareupdate-public/wiki/Initial-Deployment-Steps)<br><br>
