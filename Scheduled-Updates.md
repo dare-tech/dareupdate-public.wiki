@@ -11,7 +11,7 @@ If the App is in use, the update will remain cached locally, and the DARE Update
 
 As highlighted above, most Apps in our catalog must be closed whilst updating in order to ensure the update installs safely. This feature supplements the hourly silent update attempts and ensures Apps that are always running are updated regularly. 
 
-Generally speaking, Apps such as web browsers, email clients and conferencing Apps are rarely closed by users. The DARE Update agent is called upon to give your users a nudge towards temporarily quitting the Apps that need to update on a recurring interval. The user experience for this highly customisable and easy to configure via a JSON schema configuration profile.
+Generally speaking, Apps such as web browsers, email clients and conferencing Apps are rarely closed by users. The DARE Update agent is called upon to give your users a nudge towards temporarily quitting the Apps that need to update on a recurring interval. The user experience for this is highly customisable and easy to configure via a JSON schema configuration profile.
 
 Although the majority of the Apps in our catalog can quit and update within the user session, there are a select few which require a Log Out in order to update. Apps which prompt for a restart, or Apps which are kept running by daemons and cannot be safely updated whilst running are examples of Apps that would cause the user to be prompted to Log Out as opposed to quitting the Apps. 
 
