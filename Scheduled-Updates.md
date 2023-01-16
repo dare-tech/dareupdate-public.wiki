@@ -27,5 +27,5 @@ The below user experience video demonstrates a typical user prompt displayed to 
 [![Click for User Experience](https://user-images.githubusercontent.com/67438911/212687768-4f1d65f3-206c-4343-883b-396a1dc2cbe9.png)](https://user-images.githubusercontent.com/67438911/212686122-12fd4a09-a58f-4662-8ce5-5c5a8d19e0ff.mp4)
 
 
-
+<a href="http://example.com/" target="_blank">Click here</a>
 
