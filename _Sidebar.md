@@ -3,7 +3,7 @@
 [Requirements](https://github.com/dare-tech/dareupdate-public/wiki#requirements)<br><br>
 [Support](https://github.com/dare-tech/dareupdate-public/wiki#support)
 # Features
-Scheduled Updates<br><br>
+[Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates)<br><br>
 Forced Updates<br><br>
 Self Service Updates<br><br>
 Application Installs
