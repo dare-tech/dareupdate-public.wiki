@@ -17,7 +17,7 @@
 [7. Create the Self Service Policy](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy)<br><br>
 [8. Create the DARE Update Installer Policy](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer-Policy)
 # Managing DARE Update
-* [Custom Update Preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Agent-Preferences)<br><br>
+* [Custom Update Preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Agent-Preferences)
     * [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki)
     * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki)
     * [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki)<br><br>
