@@ -18,7 +18,7 @@
 [8. Create the DARE Update Installer Policy](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer-Policy)
 # Managing DARE Update
 * [Custom Update Preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences)
-    * [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki)
+    * [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema)
     * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki/Preference-Key-Reference)
     * [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Prompt-Text)<br><br>
 * Command Line Options<br><br>
