@@ -5,7 +5,7 @@ Before proceeding, ensure you have uploaded the JSON schema to your Jamf Pro env
 The JSON schema has two main arrays of preferences; the Scheduled Update preferences and the Forced Update preferences.
 
 <img width="398" alt="image" src="https://user-images.githubusercontent.com/67438911/212994480-9bcd12da-e44e-44db-9710-1a2631d50c9a.png">
-
+<br><br>
 Most keys are identical across the two arrays with some subtle differences.
 
 # Scheduled Update Preferences
