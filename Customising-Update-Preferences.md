@@ -1,3 +1,5 @@
+## Introduction
+
 When you deploy DARE Update, two launch daemons are created on the client machine. The first daemon is responsible for regularly running the [scheduled cached update check](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) command line option included in the agent, the other is responsible for regularly calling the agent to check for Apps that have been marked for [forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates).
 
 When these two command line options are called upon, the agent immediately checks for and applies any configured custom preferences. If no preferences are found, the default preference for each available key is used.
@@ -8,7 +10,11 @@ The recommended method of deploying these preferences is via the JSON schema con
 
 _Note: If your MDM does not support JSON schema configuration profiles, you can deploy a custom XML profile using some of the included templates as well as this wiki as a reference point. If your MDM does not support custom XML profiles, you can deploy a custom .plist file to `/Library/Preferences/com.dare.update.preferences.plist`._
 
+## Configuring Custom Preferences
 
+* [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki)<br><br>
+* [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki/Preference-Key-Reference)<br><br>
+* [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Prompt-Text)
 
 
 
