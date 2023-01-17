@@ -19,8 +19,8 @@
 # Managing DARE Update
 * [Custom Update Preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences)
     * [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki)
-    * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki)
-    * [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki)<br><br>
+    * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki/Preference-Key-Reference)
+    * [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Prompt-Text)<br><br>
 * Command Line Options<br><br>
 * Example Workflows<br><br>
 * Updating DARE Update<br><br>
