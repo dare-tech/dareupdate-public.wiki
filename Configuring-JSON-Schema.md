@@ -203,7 +203,51 @@ Use this preference to ensure that if the camera is detected as being actively i
 
 _Note: Apple Silicon Macs running prior to macOS 13 Ventura will not respect this setting. This is due to a macOS bug relating to Apple Silicon which has been resolved starting with macOS 13. To resolve this issue for Apple Silicon Macs, upgrade to macOS 13 Ventura._
 
+## Acceptable Screen Sharing Usage
 
+Use this preference to ensure that if screen sharing is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst sharing their screen on conference calls or whilst recording their screen.
 
+![image](https://user-images.githubusercontent.com/67438911/213284048-de258e3e-d1d8-4ad7-adec-229aea00c886.png)
 
+## Perform Logout Updates
+
+Use this preference to determine whether updates that require a Log Out will be ignored. By default this is set as false, meaning users will be prompted to Log Out if an update requires it. If you prefer to ignore Log Out updates and only run updates which require the App to temporarily quit, select false (not recommended).
+
+![image](https://user-images.githubusercontent.com/67438911/213284529-15a6a491-4765-4383-8479-9ae867ee8323.png)
+
+Note: To see which Apps require a Log Out to update, refer to the **Logout Required** column in the [App Catalog](https://dare.tech/applications/).
+
+## Quit Update Progress Position
+
+The update progress prompt is the small prompt that contains an update progress bar and information around the update whilst the update is running.
+
+The default position of this prompt is the top right corner of the screen. This position can be modified using the dropdown within this preference.
+
+![image](https://user-images.githubusercontent.com/67438911/213285470-e52153ec-e1ea-4a19-a749-cca10c659946.png)
+
+## Quit Update Progress Prompt Focus
+
+This preference determines whether the update progress prompt takes focus over other Apps whilst updates are running. We recommend leaving this as the default option which is false so that users can work in other Applications without being interrupted by the update progress prompt. With the update progress set as false, the prompt will only come back to the foreground if the user attempts to launch an App that is currently being updated, but other Apps can then regain focus.
+
+Alternatively, set this as true to ensure the update progress prompt is always visible in front of other running Apps during updates.
+
+![image](https://user-images.githubusercontent.com/67438911/213286318-9cbfa2d1-d8cc-494e-b427-d2b523336036.png)
+
+## Update Progress Prompt Overlay Icon
+
+Use this preference to add an overlay icon to the update progress prompts. When updates are running, the main icon displayed is the icon for the App currently being updated. The overlay icon will be displayed on the bottom right corner of the App icon.
+
+You can specify either a path to a valid .png, .jpg or .icns file, or use the selfService variable for the Jamf Self Service icon.
+
+![image](https://user-images.githubusercontent.com/67438911/213288020-a8e02e25-95a7-41cc-b2d9-a73dde48a17d.png)
+
+## Display Complete Message
+
+Use this preference to determine whether a prompt should be displayed to the user once all updates have installed. The complete message prompt is the same size as the update progress prompt and inherits the same screen position.
+
+The prompt asks the user if the want to relaunch the Apps that were updated. If the user selects nothing after 20 seconds, the prompt will disappear and Apps will not relaunch.
+
+To ensure this prompt is displayed to the user when updates are complete, set this as true, or alternatively to disable the prompt set this as false.
+
+![image](https://user-images.githubusercontent.com/67438911/213289092-78494578-c5e8-4695-8fc3-56621b07bdde.png)
 
