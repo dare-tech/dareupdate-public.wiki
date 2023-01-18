@@ -109,11 +109,15 @@ To remediate this, use the **Custom Initial Prompt Size** preference to adjust t
 
 ## Custom Single App Title
 
+_Note: In the forced update array, this preference is labelled **Custom Title**. This is because forced updates are always performed on a per-App basis, so all forced update titles are relating to a single App._
+
 Use this to customise the default title shown on any update prompt when there is 1 pending App update. You can define the name of the App using the **appName** variable.
 
 ![image](https://user-images.githubusercontent.com/67438911/213235359-0ff42fac-81a5-43c9-a1ba-06efeb816695.png)
 
 ## Custom Multiple Apps Title
+
+_Note: This preference is only present in the scheduled update array. This is because forced updates are always performed on a per-App basis, so all forced update titles are relating to a single App._
 
 Use this to customise the default title shown on any update prompt when more than one App updates are pending.
 
