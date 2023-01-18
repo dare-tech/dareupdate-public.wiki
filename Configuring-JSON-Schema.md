@@ -165,5 +165,24 @@ Use this preference to change the label on the button used to initialise a Log O
 
 ![image](https://user-images.githubusercontent.com/67438911/213247064-d8364d21-7499-49bf-87b2-9126e9475e7c.png)
 
+## App List Type
+
+This preference determines how to list Apps that have pending updates on the update prompts displayed to the user. 
+
+![image](https://user-images.githubusercontent.com/67438911/213251717-0921c93e-4fc4-415b-9cb1-905258e9ae3c.png)
+
+* **Vertical List**: This is the default setting. When configured, Apps will be displayed at the bottom of the prompt in a vertical scrollable list along with their icon and the pending version that will be installed by the update:<br><br>![VerticalList](https://user-images.githubusercontent.com/67438911/213251562-5af25714-7f38-416a-84c5-146a75aac0bc.gif)
+
+* **Horizontal List**: Select this option if you prefer to display Apps in a basic comma separated list:<br><br><img width="537" alt="image" src="https://user-images.githubusercontent.com/67438911/213253043-c6bfcaf2-037f-4abe-9d05-8505bc775ad1.png">
+
+## Prompt Refresh Interval
+
+This is the length of time in seconds that the update prompts pull focus. Without the prompts regularly pulling focus, it is easy for the user to swipe away and ignore the update prompt without choosing to either defer or update.
+
+The default value is 20 seconds. If you find this too aggressive, you can change the value to suit your needs. The minimum allowed value is 10 seconds.
+
+![image](https://user-images.githubusercontent.com/67438911/213254139-99000d32-ef18-40dd-96ff-429f0cd39025.png)
+
+
 
 
