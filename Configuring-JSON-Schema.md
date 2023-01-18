@@ -68,5 +68,102 @@ Use this preference dictionary to configure your desired deferral behaviour.
 
 ## Grace Period in Minutes
 
+This is the amount of time in minutes a user is given to save work before updates install automatically when deferrals are either not available or not configured. By default this value is 15 minutes, therefore you only need to configure this preference if you wish to decrease or increase the default grace period.
+
+![image](https://user-images.githubusercontent.com/67438911/213219321-f2e0e8a2-f36f-4b95-b329-1825ed6b0042.png)
+
+## Custom Icon
+
+By default, the icon displayed on the left hand side of the update prompts is your Jamf Self Service icon. 
+
+![image](https://user-images.githubusercontent.com/67438911/213224264-11224012-31fa-4922-9dd3-5052d8af3ba6.png)
+
+If you wish to change this to a different image, specify the path of an image to use in this field.
+
+![image](https://user-images.githubusercontent.com/67438911/213221711-e624758f-a5df-441d-9dcf-a155a507f9f0.png)
+
+## Initial Prompt Icon Overlay
+
+Configuring this option allows you to overlay a second icon on the bottom right corner of the main icon. By default no icon overlay is configured, but you can specify a valid .png, .jpg or .icns file here to add one. To use the Jamf Self Service icon as the overlayed icon, type in **selfService**
+
+The below example demonstrates this feature using an alert icon:
+
+![image](https://user-images.githubusercontent.com/67438911/213227936-64eb8a31-d36b-470b-a617-78dc03963c3d.png)
+
+![image](https://user-images.githubusercontent.com/67438911/213229375-095be123-a818-43cb-91c3-c2fa3525eabc.png)
+
+## Custom Initial Prompt Size & Custom Grace Period Prompt Size
+
+The default size of the update prompts is preconfigured to provide enough space to display the default update prompt text. If you choose to change the default prompt text, you may find the prompt size becomes either too small or too large. If the prompt is too large you will notice a lot of white space, if the prompt is too small you will notice that you need to scroll to read all of the text.
+
+To remediate this, use the **Custom Initial Prompt Size** preference to adjust the size of the initial prompts shown when deferrals are available, and the **Custom Grace Period Prompt Size** preference to adjust the size of the grace period prompts shown when there are either no available or configured deferrals.
+
+![image](https://user-images.githubusercontent.com/67438911/213230188-b1ecf7af-699e-4ea3-a8a2-f798b2669c17.png)
+
+## Custom Single App Title
+
+Use this to customise the default title shown on any update prompt when there is 1 pending App update. You can define the name of the App using the **appName** variable.
+
+![image](https://user-images.githubusercontent.com/67438911/213235359-0ff42fac-81a5-43c9-a1ba-06efeb816695.png)
+
+## Custom Multiple Apps Title
+
+Use this to customise the default title shown on any update prompt when more than one App updates are pending.
+
+![image](https://user-images.githubusercontent.com/67438911/213237216-9272e072-89a4-4242-8652-73b5558257b1.png)
+
+## Custom Prompt Messages
+
+If you choose to customise the default text displayed on the update prompts, there are a number of different prompts which relate to different scenarios that need to be modified. 
+
+The scenarios that require unique prompts are:
+
+* Single Apps vs Multiple Apps requiring an update
+* Deferrals are available vs not available/not configured
+* Updates require Apps to quit to update vs updates require a Log Out to update
+
+When customising prompt text, ensure that you customise the text on each of the keys outlined below:
+
+* **Keys relating to custom text on prompts shown when Apps need to quit to update**
+
+    * **Single App Initial Quit Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are available
+
+    * **Multiple Apps Initial Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are available
+
+    * **Single App Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
+
+    * **Multiple Apps Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>![image](https://user-images.githubusercontent.com/67438911/213244270-97b557bb-9059-4c17-8c3c-0e5ddd1f3d5a.png)
+
+* **Keys relating to custom text on prompts shown when Apps require a Log Out to update**
+
+    * **Single App Initial Log Out Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are available
+
+    * **Multiple Apps Initial Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are available
+
+    * **Single App Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
+
+    * **Multiple Apps Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>
+![image](https://user-images.githubusercontent.com/67438911/213244850-475c1bf6-a85a-4378-a566-b2be58f6ddc9.png)
+
+When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the variable reference guide wiki.
+
+## Custom Defer Button
+
+Use this preference to change the label on the button used to defer updates
+
+![image](https://user-images.githubusercontent.com/67438911/213246343-19d930c5-f2cb-46a2-87b9-886136b6f004.png)
+
+## Custom Update Button
+
+Use this preference to change the label on the button used to run updates
+
+![image](https://user-images.githubusercontent.com/67438911/213246550-b6d8dcc0-0361-46be-999b-5c3400523830.png)
+
+## Custom Log Out Button
+
+Use this preference to change the label on the button used to initialise a Log Out when Apps require a Log Out to update
+
+![image](https://user-images.githubusercontent.com/67438911/213247064-d8364d21-7499-49bf-87b2-9126e9475e7c.png)
+
 
 
