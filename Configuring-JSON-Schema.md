@@ -1,4 +1,4 @@
-In this section we'll cover the most important options in the JSON schema that should be configured during deployment.
+In this section we'll cover every preference available in the JSON schema configuration profile.
 
 Before proceeding, ensure you have uploaded the JSON schema to your Jamf Pro environment using the steps outlined in the [deployment wiki](https://github.com/dare-tech/dareupdate-public/wiki/Configuration-Profiles#dare-update-agent-preferences).
 
@@ -6,15 +6,18 @@ The JSON schema has two main arrays of preferences; the Scheduled Update prefere
 
 <img width="398" alt="image" src="https://user-images.githubusercontent.com/67438911/212994480-9bcd12da-e44e-44db-9710-1a2631d50c9a.png">
 <br><br>
-Most keys are identical across the two arrays with some subtle differences.
 
-# Scheduled Update Preferences
+Each array has identical preference keys that serve the same purpose for scheduled and forced updates respectively, although the forced update array contains fewer preferences than the scheduled update array. This is partly because deferrals and grace periods for forced updates are configured on a per-app basis when you [mark apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because there is slightly less functionality in the forced update feature.
+
+# JSON Preference Key Guide
 
 Note: The first two preference dictionaries (Run Limitations and Deferral Options) are required and configured by default. For the rest of the preferences, change the dropdown from **Not Configured** to **Configured** to configure the preferences.
 
 ![image](https://user-images.githubusercontent.com/67438911/213165956-4efdada6-8afd-4e1c-b8e4-a50f382f0832.png)
 
 ## Run Limitations
+
+_Note: This preference dictionary is unique to the Scheduled Update array._
 
 Although the scheduled cached update check is run on a frequent basis every day, the preferences in the Run Limitations dictionary ensure that users are only prompted to install updates on a specified frequency, e.g., once every week.
 
@@ -51,6 +54,8 @@ When you select one of these two options, preferences that relate to each option
 
 ## Deferral Options
 
+_Note: This preference dictionary is unique to the Scheduled Update array. Deferral options for Forced Updates are configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
+
 Use this preference dictionary to configure your desired deferral behaviour.
 
 * **Select a Deferral Option**<br>
@@ -67,6 +72,8 @@ Use this preference dictionary to configure your desired deferral behaviour.
 ![image](https://user-images.githubusercontent.com/67438911/213188627-2b634a52-4ac1-4d9c-8759-c579f3304735.png)
 
 ## Grace Period in Minutes
+
+_Note: This preference is unique to the Scheduled Update array. The grace period for Forced Updates is configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
 
 This is the amount of time in minutes a user is given to save work before updates install automatically when deferrals are either not available or not configured. By default this value is 15 minutes, therefore you only need to configure this preference if you wish to decrease or increase the default grace period.
 
