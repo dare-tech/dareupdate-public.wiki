@@ -234,6 +234,8 @@ Note: To see which Apps require a Log Out to update, refer to the **Logout Requi
 
 The update progress prompt is the small prompt that contains an update progress bar and information around the update whilst the update is running.
 
+![UpdateProgress](https://user-images.githubusercontent.com/67438911/213308072-70688b4a-2341-41f9-8d2e-fb69482d9ff9.gif)
+
 The default position of this prompt is the top right corner of the screen. This position can be modified using the dropdown within this preference.
 
 ![image](https://user-images.githubusercontent.com/67438911/213285470-e52153ec-e1ea-4a19-a749-cca10c659946.png)
