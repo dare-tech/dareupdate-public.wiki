@@ -256,7 +256,7 @@ You can specify either a path to a valid .png, .jpg or .icns file, or use the se
 
 ![image](https://user-images.githubusercontent.com/67438911/213288020-a8e02e25-95a7-41cc-b2d9-a73dde48a17d.png)
 
-![image](https://user-images.githubusercontent.com/67438911/213308442-b4c43166-7d01-4fa4-a5d2-c72868304c67.png)
+<img width="498" alt="image" src="https://user-images.githubusercontent.com/67438911/213308734-c61fa8df-d0a4-4772-bfc5-f050ca5188f2.png">
 
 ## Display Complete Message
 
