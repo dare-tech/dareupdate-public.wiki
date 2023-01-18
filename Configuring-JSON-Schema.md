@@ -180,6 +180,8 @@ Use this preference to change the label on the button used to initialise a Log O
 
 ## App List Type
 
+_Note: This preference is only available in the Scheduled Updates array. This is because Forced Updates are performed on a per-App basis and therefore do not contain App lists_
+
 This preference determines how to list Apps that have pending updates on the update prompts displayed to the user. 
 
 ![image](https://user-images.githubusercontent.com/67438911/213251717-0921c93e-4fc4-415b-9cb1-905258e9ae3c.png)
