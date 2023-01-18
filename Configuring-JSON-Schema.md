@@ -256,11 +256,15 @@ You can specify either a path to a valid .png, .jpg or .icns file, or use the se
 
 ![image](https://user-images.githubusercontent.com/67438911/213288020-a8e02e25-95a7-41cc-b2d9-a73dde48a17d.png)
 
+![image](https://user-images.githubusercontent.com/67438911/213308442-b4c43166-7d01-4fa4-a5d2-c72868304c67.png)
+
 ## Display Complete Message
 
 Use this preference to determine whether a prompt should be displayed to the user once all updates have installed. The complete message prompt is the same size as the update progress prompt and inherits the same screen position.
 
 The prompt asks the user if the want to relaunch the Apps that were updated. If the user selects nothing after 20 seconds, the prompt will disappear and Apps will not relaunch.
+
+<img width="503" alt="image" src="https://user-images.githubusercontent.com/67438911/213308585-8d2671dc-e3a4-4c0b-bf56-f7fe0ef3c6ba.png">
 
 To ensure this prompt is displayed to the user when updates are complete, set this as true, or alternatively to disable the prompt set this as false.
 
