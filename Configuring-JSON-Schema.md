@@ -46,7 +46,7 @@ When you select one of these two options, preferences that relate to each option
 
 * **Specify Patch Frequency Preferences**
 
-     * **Frequency to prompt users**: Use this dropdown to select how often frequently you want to prompt users to update<br>
+     * **Frequency to prompt users**: Use this dropdown to select how often you want to prompt users to update<br>
 ![image](https://user-images.githubusercontent.com/67438911/213183883-c6e32cfc-9edc-404b-b441-016b62f79de1.png)
 
      * **Single Prompt Mode**: This option determines how DARE Update should behave if the user defers the update. Leave this option checked will ensure that if the user defers the update, they will not get prompted to update again until the configured frequency has elapsed again, e.g., one week later. Leave this unchecked if you prefer to prompt the user on a recurring basis after deferring (by default every 3 hours) until the update is installed<br>
