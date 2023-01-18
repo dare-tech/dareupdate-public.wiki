@@ -154,6 +154,8 @@ When customising prompt text, ensure that you customise the text on each of the 
 
 When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the variable reference guide wiki.
 
+_Note: When configuring custom forced update messages, the single and multiple App options are not present. This is because forced updates are run on an individual App basis, so the prompts are always single App prompts_
+
 ## Custom Defer Button
 
 Use this preference to change the label on the button used to defer updates
