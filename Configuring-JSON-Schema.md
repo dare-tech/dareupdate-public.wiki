@@ -60,7 +60,7 @@ Use this preference dictionary to configure your desired deferral behaviour.
      * **Specify Deferral Limit**: Configuring a deferral limit for updates ensures that users cannot defer the update indefinitely. The deferral limit you configure here is how many times the user will be allowed to defer the update before being forced to install the update. Use the **Deferral Limit** field to specify your desired deferral limit<br>
 ![image](https://user-images.githubusercontent.com/67438911/213187536-fe8cec1a-f156-41be-a86c-c851d9f8c471.png)
 
-     * **Disable Deferral Limit**: Selecting this option will allow users to defer the update with no limit before being forced to update. We recommend only using this option if you plan to create a workflow which utilises forcing the update on demand<br>
+     * **Disable Deferral Limit**: Selecting this option will allow users to defer the update indefinitely. We recommend only using this option if you plan to create a workflow which utilises forcing the update on demand<br>
 ![image](https://user-images.githubusercontent.com/67438911/213188376-863ade99-08cf-4801-bfea-26b4f2312d65.png)
 
      * **Disable Deferrals**: Selecting this option will mean that users will not be given any opportunity to defer and will instead be given a grace period to save any work before the updates are automatically installed<br>
