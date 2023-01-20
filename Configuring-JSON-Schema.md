@@ -7,7 +7,7 @@ The JSON schema has two main arrays of preferences; the [Scheduled Updates](http
 <img width="398" alt="image" src="https://user-images.githubusercontent.com/67438911/212994480-9bcd12da-e44e-44db-9710-1a2631d50c9a.png">
 <br><br>
 
-Each array has identical preference keys that serve the same purpose for scheduled and forced updates respectively, although the forced update array contains fewer preferences than the scheduled update array. This is partly because deferrals and grace periods for forced updates are configured on a per-app basis when you [mark apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because there is slightly less functionality in the forced update feature.
+Each array has identical preference keys that serve the same purpose for scheduled and forced updates respectively, although the forced update array contains fewer preferences than the scheduled update array. This is partly because deferrals and grace periods for forced updates are configured on a per-app basis when you [mark apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because there is slightly less functionality required in the forced update feature.
 
 # JSON Preference Key Guide
 
