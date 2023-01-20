@@ -226,7 +226,7 @@ Use this preference to ensure that if screen sharing is detected as being active
 
 ## Perform Logout Updates
 
-Use this preference to determine whether updates that require a Log Out will be ignored. By default this is set as false, meaning users will be prompted to Log Out if an update requires it. If you prefer to ignore Log Out updates and only run updates which require the App to temporarily quit, select false (not recommended).
+Use this preference to determine whether updates that require a Log Out will be ignored. By default this is set as true, meaning users will be prompted to Log Out if an update requires it. If you prefer to ignore Log Out updates and only run updates which require the App to temporarily quit, select false (not recommended).
 
 ![image](https://user-images.githubusercontent.com/67438911/213284529-15a6a491-4765-4383-8479-9ae867ee8323.png)
 
