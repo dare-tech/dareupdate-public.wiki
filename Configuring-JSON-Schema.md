@@ -156,7 +156,7 @@ When customising prompt text, ensure that you customise the text on each of the 
     * **Multiple Apps Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/213244850-475c1bf6-a85a-4378-a566-b2be58f6ddc9.png)
 
-When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the variable reference guide wiki.
+When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the [Custom Message Variables wiki](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference).
 
 _Note: When configuring custom forced update messages, the single and multiple App options are not present. This is because forced updates are run on an individual App basis, so the prompts are always single App prompts_
 
