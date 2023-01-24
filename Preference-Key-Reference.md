@@ -4,11 +4,6 @@ The below plist key reference is to be used for guidance when configuring custom
 
 The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
 
-## Scheduled Updates
-
-* **Dictionary**: ScheduledUpdates
-
-* **Description**: This is the key label for the Scheduled Updates preference dictionary. The below keys are available to configure within this dictionary.
 
 ### Run Limitations Dictionary
 
@@ -88,5 +83,12 @@ The plist structure consists of two main preference dictionaries; the [Scheduled
 | updateProgressPosition | The position on the screen of the prompt which displays the progress of an App-quit update. The default position is top right.<br><br>**Possible Values:**<br>topright<br>right<br>bottomright<br>topleft<br>left<br>bottomleft<br>top<br>center/centre<br>bottom | \<key\>updateProgressPosition\</key\><br>\<string\>topright\</string\> |
 | updateProgressFocus | Determines whether the quit update progress prompt is always on top during quit updates. **True** makes the prompt appear on top of any other Apps, **False** will allow other apps to be on top of the progress prompt. | \<key\>updateProgressFocus\</key\><br>\<false/\> |
 | displayCompletePrompt | Determines whether a prompt is displayed to the user to inform them that the updates are complete. The prompt will inherit the same window position as the update progress prompt. The default value is true | \<key\>displayCompletePrompt\</key\><br>\<true/\> |
+
+## Forced Updates
+
+* **Dictionary**: ForcedUpdates
+
+* **Description**: This is the key label for the Forced Updates preference dictionary. The below keys are available to configure within this dictionary.
+
 
 
