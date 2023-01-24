@@ -4,6 +4,8 @@ The below plist key reference is to be used for guidance when configuring custom
 
 The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
 
+We recommend referring to the included template plist to get a full understanding of the structure required when configuring the preferences, then use this guide to gain an understanding of the functionality each preference offers.
+
 ## Scheduled Updates
 
 * **Dictionary**: ScheduledUpdates
@@ -93,7 +95,7 @@ The plist structure consists of two main preference dictionaries; the [Scheduled
 
 * **Dictionary**: ForcedUpdates
 
-* **Description**: This is the key label for the Forced Updates preference dictionary. The below keys are available to configure within this dictionary.
+* **Description**: This is the key label for the Forced Updates preference dictionary. There are fewer preferences available to configure in the Forced Update dictionary than listed above in the Scheduled Updates dictionary. This is partly because deferral and grace period options for forced updates are configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates), and partly because less functionality is required for forced updates.
 
 ### Forced Updates - Preference Keys
 
