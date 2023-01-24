@@ -55,3 +55,13 @@ The plist structure consists of two main preference dictionaries; the [Scheduled
 | ----------- | ----------- | ----------- |
 | promptHeight | The height in points of the prompt | \<key\>promptHeight\</key\><br>\<integer\>330\</integer\> |
 | promptWidth | The width in points of the prompt | \<key\>promptWidth\</key\><br>\<integer\>640\</integer\> |
+
+## Scheduled Update Dictionary Keys
+
+* **Description**: The remainder of the keys outlined below all reside directly in the Scheduled Updates dictionary. All of the remaining keys are optional but it is recommended that you refer to each preference and configure accordingly to help improve the user experience.
+
+| Key | Description | Example |
+| ----------- | ----------- | ----------- |
+| appListType | Determines how to display the list of Apps when there are multiple pending App updates. Apps can either be displayed in a vertical scrollable list beneath the prompt message, or displayed horizontally as part of the prompt message. When using the horizontal list option, the list is stored in the appList [variable](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference) | Vertical list:<br>\<key\>appListType\</key\><br>\<string\>vertical\</string\><br><br>Horizontal list:<br>\<key\>appListType\</key\><br>\<string\>horizontal\</string\> |
+| refreshInterval | The amount of time in seconds the user prompts refresh. The prompts require a refresh to pull focus if the user swipes away to ignore the prompt and ensures they either select defer or update. The default value is 20 seconds. The minimum allowed value is 10 seconds | \<key\>refreshInterval\</key\><br>\<integer\>30\</integer\> |
+| acceptableAppBundleIDs | Application Bundle IDs specified in this array will prevent DARE Update from prompting users to update if the App(s) are identified as being active in the foreground (You can specify one or more Bundle IDs). To get Bundle IDs, enter the following in terminal (replacing Safari with the relevant App): defaults read /Applications/Safari.app/Contents/Info.plist CFBundleIdentifier | \<key\>acceptableAppBundleIDs\</key\><br>\<array\><br>  \<string\>us.zoom.xos\</string\><br>  \<string\>com.apple.iWork.Keynote\</string\><br>\</array\> |
