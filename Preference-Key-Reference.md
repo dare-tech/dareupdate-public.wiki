@@ -4,6 +4,11 @@ The below plist key reference is to be used for guidance when configuring custom
 
 The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
 
+## Scheduled Updates
+
+* **Dictionary**: ScheduledUpdates
+
+* **Description**: This is the key label for the Scheduled Updates preference dictionary. The below keys are available to configure within this dictionary.
 
 ### Run Limitations Dictionary
 
@@ -89,6 +94,33 @@ The plist structure consists of two main preference dictionaries; the [Scheduled
 * **Dictionary**: ForcedUpdates
 
 * **Description**: This is the key label for the Forced Updates preference dictionary. The below keys are available to configure within this dictionary.
+
+### Forced Updates - Preference Keys
+
+* **Description**: The keys outlined below all reside directly in the Forced Updates dictionary. 
+
+| Key | Description | Example |
+| ----------- | ----------- | ----------- |
+
+### Forced Updates - Custom Prompt Size Dictionaries
+
+* **Dictionary**: customInitialPromptSize
+
+* **Description**: This is a nested dictionary within the main **ScheduledUpdates** dictionary. This is an optional preference which allows you to customise the size of the prompts displayed to users when updates are pending and deferrals are configured and available. You should only modify the prompt size if you have customised the update message and need to increase or decrease the prompt size to align with the new message. If you are using the default update messages, the correct prompt size is pre-configured, so this preference can be ignored.
+
+| Key | Description | Example |
+| ----------- | ----------- | ----------- |
+| promptHeight | The height in points of the prompt | \<key\>promptHeight\</key\><br>\<integer\>330\</integer\> |
+| promptWidth | The width in points of the prompt | \<key\>promptWidth\</key\><br>\<integer\>640\</integer\> |
+
+* **Dictionary**: customGracePromptSize
+
+* **Description**: This is a nested dictionary within the main **ScheduledUpdates** dictionary. This is an optional preference which allows you to customise the size of the prompt displayed to users when updates are pending and deferrals are either not configured or not available. You should only modify the prompt size if you have customised the update message and need to increase or decrease the prompt size to align with the new message. If you are using the default update messages, the correct prompt size is pre-configured, so this preference can be ignored.
+
+| Key | Description | Example |
+| ----------- | ----------- | ----------- |
+| promptHeight | The height in points of the prompt | \<key\>promptHeight\</key\><br>\<integer\>330\</integer\> |
+| promptWidth | The width in points of the prompt | \<key\>promptWidth\</key\><br>\<integer\>640\</integer\> |
 
 
 
