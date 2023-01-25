@@ -70,7 +70,7 @@ Some key things to consider before configuring this profile are:
 * How many deferrals (if any) will be allowed before enforcing the updates
 * When to avoid prompting users, e.g., if the user is using a particular App such as Zoom, or if the camera/screen sharing is in use
 
-For a full overview of every preference available in this profile, see the Preference Key wiki.
+For a full overview of every preference available in this profile, see the [Custom Preferences wiki](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences).
 
 **Deploying the Agent Preferences Profile**
 
@@ -91,7 +91,7 @@ For a full overview of every preference available in this profile, see the Prefe
 6. Click **Upload** and navigate to the downloaded Github repository resources, then to the **Configuration Profiles > JSON Schema** directory, select the **DARE Update - Agent Preferences Schema.json** file and click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/211354986-0e139977-d738-4128-a84e-5314fe8e171b.png)
 
-7. Use the Preference Key wiki to configure your desired user experience preferences for scheduled and forced updates
+7. Use the [Custom Preferences wiki](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences) to configure your desired user experience preferences for scheduled and forced updates
 
 8. Click **Scope** and add in your desired scope target for DARE Update, then click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/211071430-7e0b2cff-b698-4b94-a786-c69e658ab0dc.png)
