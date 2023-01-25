@@ -60,7 +60,7 @@ We recommend referring to the included [template plist](https://github.com/dare-
 | promptHeight | The height in points of the prompt | \<key\>promptHeight\</key\><br>\<integer\>330\</integer\> |
 | promptWidth | The width in points of the prompt | \<key\>promptWidth\</key\><br>\<integer\>640\</integer\> |
 
-## Scheduled Updates - Main Dictionary Keys
+### Scheduled Updates - Main Dictionary Keys
 
 * **Description**: The remainder of the keys outlined below all reside directly in the Scheduled Updates dictionary. All of the remaining keys are optional but it is recommended that you refer to each preference and configure accordingly to help improve the user experience.
 
