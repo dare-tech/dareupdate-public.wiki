@@ -26,13 +26,13 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 
 **Syntax**: `sudo dareupdate -u prompt`
 
-**Description**: This is the option called on a recurring basis (by default once every three hours) by the scheduled cached update daemon located at `/Library/LaunchDaemons/com.dare.update.notifications.plist`. This option tells the agent to check for any pending cached updates. If the agent finds cached updates, it then checks the configured [run limitation preferences](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#run-limitations), and if necessary prompts the user to install the pending cached updates. Using this option at the command line will simulate what happens when the daemon calls the option, and is a good way to test the scheduled updates workflow on-demand after configuring your desired preferences.
+**Description**: This is the option called on a recurring basis (by default once every three hours) by the scheduled cached update daemon located at `/Library/LaunchDaemons/com.dare.update.notifications.plist`. This option tells the agent to check for any pending cached updates. If the agent finds cached updates, it then checks the configured [run limitation preferences](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#run-limitations), and if necessary prompts the user to install the pending cached updates. Using this option at the command line will simulate what happens when the daemon calls the option. This is a good way to test the scheduled updates workflow on-demand after configuring your desired [preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences).
 
 ### On-Demand Cached Update Grace Period Prompt
 
 **Syntax**: `sudo dareupdate -u timerPrompt`
 
-**Description**: When this option is called, the grace period prompt normally shown when all deferrals are used up is displayed. This option was added for customers who prefer not to set a deferral limit for updates and instead wish to set a deadline to install updates, e.g., users are allowed to defer Monday-Thursday, but are then forced to update on Friday. This workflow would consist of the  `/Library/LaunchDaemons/com.dare.update.notifications.plist` daemon calling the `sudo dareupdate -u prompt` option Monday to Thursday, then a second daemon would be present to call this `sudo dareupdate -u timerPrompt` option on a Friday.
+**Description**: When this option is called, the grace period prompt normally shown when all deferrals are used up is displayed. This option was added for customers who prefer not to set a deferral limit for updates and instead wish to set a deadline to install updates, e.g., users are allowed to defer Monday-Thursday, but are then forced to update on Friday. This workflow would consist of the  `/Library/LaunchDaemons/com.dare.update.notifications.plist` daemon calling the `sudo dareupdate -u prompt` option Monday to Thursday, then a second daemon would be present to call the `sudo dareupdate -u timerPrompt` option on a Friday.
 
 ### On-demand Jamf Self Service Updates
 
@@ -44,7 +44,7 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 
 **Syntax**: `sudo dareupdate -u check`
 
-**Description**: This option is useful when testing update workflows as it tells DARE Update to check for and download any available App updates. This is the option that is automatically run in the background every hour which either installs or caches any available updates. If you are testing scheduled or forced update workflows, ensure that the App you want to be prompted to update is open when you run this, otherwise the App will be silently updated immediately after the update has downloaded and you will see no update prompts.
+**Description**: This option is useful when testing update workflows as it tells DARE Update to check for and download any available App updates. This is the option that is automatically run in the background every hour which either silently installs or caches any available updates. If you are testing scheduled or forced update workflows, ensure that the App you want to be prompted to update is open when you run this, otherwise the App will be silently updated immediately after the update has downloaded and no prompts will be displayed.
 
 ### Show Help
 
