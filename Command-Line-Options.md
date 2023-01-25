@@ -1,0 +1,60 @@
+The DARE Update agent is essentially a macOS command line tool. For the day to day running of DARE Update, launch daemons initiate scheduled and forced updates by utilising the command line options, and likewise Jamf Pro uses the command line options available for features such as Application installs, Self Service updates and marking Apps for forced updates.
+
+The DARE Update agent is located in the `/Library/Application Support/DARE/Bin/` directory, and is symlinked at `/usr/local/bin/dareupdate`.
+
+The command line options available are useful in scenarios such as when testing or troubleshooting DARE Update workflows.
+
+A basic help page can be accessed by typing `dareupdate help` into the command line:
+
+![image](https://user-images.githubusercontent.com/67438911/214611483-99a50c06-1eb5-4fe4-89bc-c3dc9f245497.png)
+
+## Command Line Option Overview
+
+### Application Installs 
+
+**Syntax**: `sudo dareupdate -i "AppName"`
+
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing an Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dare.tech/applications/). Ensure you include the quotes when defining the App installation name so that spaces are escaped in Apps which have spaces as part of the install format name.
+
+### Force App Updates
+
+**Syntax**: `sudo dareupdate -u force`
+
+**Description**: This is the option called on a recurring basis (by default once every hour) by the forced update daemon located at `/Library/LaunchDaemons/com.dare.update.forcepatch.plist`. This option tells the agent to check for any Apps that have been marked for forced updates. If a forced update receipt is found, the agent will attempt the update. If no receipt is found, the agent will exit and take no further action. To mark an App for a forced update, see the [forced update wiki](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates).
+
+### Prompt to Install Cached Updates
+
+**Syntax**: `sudo dareupdate -u prompt`
+
+**Description**: This is the option called on a recurring basis (by default once every three hours) by the scheduled cached update daemon located at `/Library/LaunchDaemons/com.dare.update.notifications.plist`. This option tells the agent to check for any pending cached updates. If the agent finds cached updates, it then checks the configured [run limitation preferences](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#run-limitations), and if necessary prompts the user to install the pending cached updates. Using this option at the command line will simulate what happens when the daemon calls the option, and is a good way to test the scheduled updates workflow on-demand after configuring your desired preferences.
+
+### On-Demand Cached Update Grace Period Prompt
+
+**Syntax**: `sudo dareupdate -u timerPrompt`
+
+**Description**: When this option is called, the grace period prompt normally shown when all deferrals are used up is displayed. This option was added for customers who prefer not to set a deferral limit for updates and instead wish to set a deadline to install updates, e.g., users are allowed to defer Monday-Thursday, but are then forced to update on Friday. This workflow would consist of the  `/Library/LaunchDaemons/com.dare.update.notifications.plist` daemon calling the `sudo dareupdate -u prompt` option Monday to Thursday, then a second daemon would be present to call this `sudo dareupdate -u timerPrompt` option on a Friday.
+
+### On-demand Jamf Self Service Updates
+
+**Syntax**: `sudo dareupdate -u selfService`
+
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script as part of a Jamf Pro policy when a user initiates a Self Service update. The option can be called at any time via the command line and you will get the same result as seen when a user initiates the policy in Jamf Self Service.
+
+### Check for New Updates
+
+**Syntax**: `sudo dareupdate -u check`
+
+**Description**: This option is useful when testing update workflows as it tells DARE Update to check for and download any available App updates. This is the option that is automatically run in the background every hour which either installs or caches any available updates. If you are testing scheduled or forced update workflows, ensure that the App you want to be prompted to update is open when you run this, otherwise the App will be silently updated immediately after the update has downloaded and you will see no update prompts.
+
+### Show Help
+
+**Syntax**: `dareupdate help`
+
+**Description**: Displays a basic DARE Update usage page.
+
+### Print Version
+
+**Syntax**: `dareupdate -v` or `dareupdate -version`
+
+**Description**: Displays the version of DARE Update running on the computer.
+
