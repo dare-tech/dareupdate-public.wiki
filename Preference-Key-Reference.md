@@ -14,7 +14,7 @@ We recommend referring to the included [template plist](https://github.com/dare-
 
 * **Description**: This is the key label for the Scheduled Updates preference dictionary. The below keys are available to configure within this dictionary.
 
-### Run Limitations Dictionary
+### Scheduled Updates - Run Limitations Dictionary
 
 * **Dictionary**: runLimitations
 
@@ -29,7 +29,7 @@ We recommend referring to the included [template plist](https://github.com/dare-
 | frequencyOption | If you configured **specifyFrequency** as the **runType** value, use this key to define how regularly users should be prompted to install pending updates.<br><br>Available values:<br>**oneDay** for daily<br>**oneWeek** for once every week<br>**twoWeeks** for once every 2 weeks<br>**threeWeeks** for once every 3 weeks<br>**fourWeeks** for once every 4 weeks<br><br>_Note: If you configured **specifyPatchDay** as the **runType** value, this key is not applicable and will not be respected._ | \<key\>frequencyOption\</key\><br>\<string\>oneWeek\</string\> |
 | singlePromptMode | This option determines how DARE Update should behave if the user defers the update. Setting as **true** will ensure that if the user defers the update, they will not get prompted to update again until the configured frequency has elapsed again, e.g., one week later. Set this as **false** if you prefer to prompt the user on a recurring basis after deferring (by default every 3 hours) until the update is installed<br><br>_Note: If you configured **specifyPatchDay** as the **runType** value, this key is not applicable and will not be respected._ | \<key\>singlePromptMode\</key\><br>\<true/\> |
 
-### Deferral Configuration Dictionary
+### Scheduled Updates -  Deferral Configuration Dictionary
 
 * **Dictionary**: deferralConfiguration
 
@@ -40,7 +40,7 @@ We recommend referring to the included [template plist](https://github.com/dare-
 | deferralOption | Use this key to define one of the below deferral options:<br><br>**specifyDeferralLimit**: Configuring a deferral limit for updates ensures that users cannot defer the update indefinitely.<br><br>**disableDeferralLimit**: Using this value will allow users to defer the update indefinitely. We recommend only using this option if you plan to create a workflow which utilises forcing the update on demand.<br><br>**disableDeferrals**: Using this value will mean that users will not be given any opportunity to defer and will instead be given a grace period to save any work before the updates are automatically installed | \<key\>deferralOption\</key\><br>\<string\>specifyDeferralLimit\</string\> |
 | specifyLimit | If you configured **specifyDeferralLimit** as the **deferralOption** value, use this key to define the amount of times a user can defer an update before it installs automatically. The default value if no custom value is defined is 2 allowed deferrals | \<key\>specifyLimit\</key\><br>\<integer\>4\</integer\> |
 
-### Custom Prompt Size Dictionaries
+### Scheduled Updates -  Custom Prompt Size Dictionaries
 
 * **Dictionary**: customInitialPromptSize
 
@@ -60,7 +60,7 @@ We recommend referring to the included [template plist](https://github.com/dare-
 | promptHeight | The height in points of the prompt | \<key\>promptHeight\</key\><br>\<integer\>330\</integer\> |
 | promptWidth | The width in points of the prompt | \<key\>promptWidth\</key\><br>\<integer\>640\</integer\> |
 
-## Scheduled Update Dictionary Keys
+## Scheduled Updates - Main Dictionary Keys
 
 * **Description**: The remainder of the keys outlined below all reside directly in the Scheduled Updates dictionary. All of the remaining keys are optional but it is recommended that you refer to each preference and configure accordingly to help improve the user experience.
 
