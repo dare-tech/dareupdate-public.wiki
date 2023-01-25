@@ -21,7 +21,7 @@
     * [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema)
     * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki/Preference-Key-Reference)
     * [Custom Message Variables](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference)<br><br>
-* Command Line Options<br><br>
+* [Command Line Options](https://github.com/dare-tech/dareupdate-public/wiki/Command-Line-Options)<br><br>
 * Example Workflows<br><br>
 * Updating DARE Update<br><br>
 * Troubleshooting<br><br>
