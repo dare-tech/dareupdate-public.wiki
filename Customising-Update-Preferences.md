@@ -12,7 +12,7 @@ _Note: If your MDM does not support JSON schema configuration profiles, you can 
 
 ## Configuring Custom Preferences
 
-* [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki)<br><br>
+* [JSON Schema](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema)<br><br>
 * [Preference Key Reference](https://github.com/dare-tech/dareupdate-public/wiki/Preference-Key-Reference)<br><br>
 * [Customising Prompt Text](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Prompt-Text)
 
