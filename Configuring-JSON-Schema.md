@@ -244,7 +244,7 @@ The default position of this prompt is the top right corner of the screen. This 
 
 ## Quit Update Progress Prompt Focus
 
-This preference determines whether the update progress prompt takes focus over other Apps whilst updates are running. We recommend leaving this as the default option which is false so that users can work in other Applications without being interrupted by the update progress prompt. With the update progress set as false, the prompt will only come back to the foreground if the user attempts to launch an App that is currently being updated, but other Apps can then regain focus.
+This preference determines whether the update progress prompt takes focus over other Apps whilst updates are running. We recommend leaving this as the default option of false so that users can work in other Applications without being interrupted by the update progress prompt. With this option set as false, the prompt will only come back to the foreground if the user attempts to launch an App that is currently being updated, but subsequently other Apps can then still regain focus for the rest of the update.
 
 Alternatively, set this as true to ensure the update progress prompt is always visible in front of other running Apps during updates.
 
@@ -264,7 +264,7 @@ You can specify either a path to a valid .png, .jpg or .icns file, or use the se
 
 Use this preference to determine whether a prompt should be displayed to the user once all updates have installed. The complete message prompt is the same size as the update progress prompt and inherits the same screen position.
 
-The prompt asks the user if the want to relaunch the Apps that were updated. If the user selects nothing after 20 seconds, the prompt will disappear and Apps will not relaunch.
+The prompt asks the user if they want to relaunch the Apps that were updated. If the user selects nothing after 20 seconds, the prompt will disappear and Apps will not relaunch.
 
 <img width="503" alt="image" src="https://user-images.githubusercontent.com/67438911/213308585-8d2671dc-e3a4-4c0b-bf56-f7fe0ef3c6ba.png">
 
