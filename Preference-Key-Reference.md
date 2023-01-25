@@ -4,6 +4,8 @@ The below plist key reference is to be used for guidance when configuring custom
 
 The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
 
+All preferences reside under the `com.dare.update.preferences` preference domain.
+
 We recommend referring to the included [template plist](https://github.com/dare-tech/dareupdate-public/blob/main/Configuration%20Profiles/PLIST%20Template/DARE%20Update%20Preferences%20Template.plist) to get a full understanding of the structure required when configuring the preferences, then use this guide to gain an understanding of the functionality each preference offers.
 
 ## Scheduled Updates
