@@ -2,7 +2,7 @@ The forced update option is another feature of the DARE Update agent which can b
 
 This feature can be utilised when a day zero vulnerability has been identified to ensure that you can patch the affected App as quickly as possible.
 
-You can use a basic Jamf Pro policy to mark Apps for forced updates. The DARE Update agent checks for forced update receipts on an hourly basis, and as soon as a receipt is found it takes action by either silently updating the App if it is not in use, or prompting the user to quit the App to update if is in use.
+You can use a basic Jamf Pro policy to mark Apps for forced updates. The DARE Update agent checks for forced update receipts on an hourly basis, and as soon as a receipt is found it takes action by either silently updating the App if it is not in use, or prompting the user to quit the App to update if it is in use.
 
 ## Marking Apps for Forced Updates
 
