@@ -14,7 +14,7 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 
 **Syntax**: `sudo dareupdate -i "AppName"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing an Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dare.tech/applications/). Ensure you include the quotes when defining the App installation name so that spaces are escaped in Apps which have spaces as part of the install format name.
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing an Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dare.tech/applications/). Ensure you include the quotes when defining the App installation name so that spaces are escaped in Apps which have spaces as part of the name.
 
 ### Force App Updates
 
