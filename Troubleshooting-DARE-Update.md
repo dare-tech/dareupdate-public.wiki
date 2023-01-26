@@ -40,7 +40,7 @@ With this Smart Group in place, you will be notified via email as soon as any er
 
 For support with any errors you encounter with DARE Update, raise a support ticket with our help desk by emailing helpdesk@dare.tech.
 
-
+To help us resolve your problem as quickly as possible, please provide as much error information as possible using the methods outlined above.
 
 
 
