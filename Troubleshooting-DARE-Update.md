@@ -34,7 +34,7 @@ _Note: Before proceeding, ensure you have uploaded the required extension attrib
 4. Set the operator dropdown as **like**, set the value as **Error** and click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/214914898-15fa9191-df2a-4b59-9e57-7eba412e5404.png)
 
-With this Smart Group in place, you will be notified via email as soon as any errors occur.
+With this Smart Group in place, you will be notified via email as soon as any errors occur across your estate on an ongoing basis.
 
 ## Support
 
