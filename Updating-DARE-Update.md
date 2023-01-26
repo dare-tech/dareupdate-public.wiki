@@ -42,5 +42,5 @@ _Note: Before proceeding, ensure you have added the DARE Update patch title sour
 10. In the **Scope** tab, select a desired deployment target for the update and click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/214842697-ff7a7cee-ac2d-452b-8b30-f717dca6266c.png)
 
-DARE Update will then be deployed by Jamf Pro at the next check-in. The update is still a silent background install when using this method.
+DARE Update will then be patched by the Jamf Pro patch policy at the next check-in. The update is still a silent background install when using this method, meaning users will not be interrupted during the update.
 
