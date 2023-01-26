@@ -22,4 +22,7 @@ This policy will deploy the installer for DARE Update as well as the launch daem
 7. Navigate to the **Scope** tab and configure your desired scoping target for DARE Update (in this example we are using the **DARE Update - Not Installed** Smart Computer Group you created in the previous steps) then click **Save**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212410249-ea9b1f05-5bcc-4735-944d-6135059ac505.png)<br><br>Jamf Pro will then begin to deploy DARE Update when your computers start checking in.<br><br>You can monitor the progress of the deployment using the policy logs, and the number of computers in the **DARE Update - Installed** Smart Computer Group you created in the previous steps should begin to increase<br><br>![image](https://user-images.githubusercontent.com/67438911/212410536-871bce56-829a-46bf-a146-b3980654fe30.png)
 
+***
+
+**Next Step:** [Add DARE Update Patch Titles (Optional)](https://github.com/dare-tech/dareupdate-public/wiki/Add-DARE-Patch-Management-Titles)
 
