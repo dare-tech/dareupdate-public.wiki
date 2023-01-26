@@ -15,7 +15,7 @@
 [5. Upload the Installer](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer)<br><br>
 [6. Create Smart Computer Groups](https://github.com/dare-tech/dareupdate-public/wiki/Installation-Status-Smart-Group)<br><br>
 [7. Create the Self Service Policy](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy)<br><br>
-[8. Create the DARE Update Installer Policy](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer-Policy)
+[8. Create the DARE Update Installer Policy](https://github.com/dare-tech/dareupdate-public/wiki/DARE-Update-Installer-Policy)<br><br>
 [9. Add DARE Update Patch Titles (Optional)](https://github.com/dare-tech/dareupdate-public/wiki/Add-DARE-Patch-Management-Titles)
 # Managing DARE Update
 * [Custom Update Preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences)
