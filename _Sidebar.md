@@ -2,7 +2,7 @@
 [Introduction](https://github.com/dare-tech/dareupdate-public/wiki#introduction)<br><br>
 [Requirements](https://github.com/dare-tech/dareupdate-public/wiki#requirements)<br><br>
 [Support](https://github.com/dare-tech/dareupdate-public/wiki#support)
-# Features
+# DARE Update Features
 [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates)<br><br>
 [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates)<br><br>
 [Self Service Updates](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Updates)<br><br>
