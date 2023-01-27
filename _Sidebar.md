@@ -24,5 +24,5 @@
     * [Custom Message Variables](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference)<br><br>
 * [Command Line Options](https://github.com/dare-tech/dareupdate-public/wiki/Command-Line-Options)<br><br>
 * [Updating DARE Update](https://github.com/dare-tech/dareupdate-public/wiki/Updating-DARE-Update)<br><br>
-* [Log Files and Catching Errors](https://github.com/dare-tech/dareupdate-public/wiki/Troubleshooting-DARE-Update)<br><br>
+* [Log Files and Catching Errors](https://github.com/dare-tech/dareupdate-public/wiki/Log-Files-and-Catching-Errors)<br><br>
 * [Uninstalling DARE Update](https://github.com/dare-tech/dareupdate-public/wiki/Uninstalling-DARE-Update)
