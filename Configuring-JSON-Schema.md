@@ -235,7 +235,7 @@ Use this preference to determine whether updates that require a Log Out will be 
 
 ![image](https://user-images.githubusercontent.com/67438911/213284529-15a6a491-4765-4383-8479-9ae867ee8323.png)
 
-Note: To see which Apps require a Log Out to update, refer to the **Logout Required** column in the [App Catalog](https://dare.tech/applications/).
+Note: To see which Apps require a Log Out to update, refer to the **Logout Required** column in the [App Catalog](https://dareupdate.co).
 
 ## Quit Update Progress Position
 
