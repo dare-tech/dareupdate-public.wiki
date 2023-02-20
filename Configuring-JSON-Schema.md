@@ -56,6 +56,7 @@ When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Windo
 When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Window (Patch Day)** field appears and allows you to define a minimum deferral period in minutes.<br>
 ![image](https://user-images.githubusercontent.com/67438911/220174627-92380a86-25b9-4337-8ec9-99bb595c1221.png)
 
+Note: If DARE Update finds no preferences configuration profile, the default behaviour is to prompt users to update **once every week** with **single prompt mode** enabled. 
 
 ## Deferral Options
 
