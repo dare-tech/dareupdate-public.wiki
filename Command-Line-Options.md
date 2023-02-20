@@ -6,7 +6,7 @@ The command line options available are useful in scenarios such as when testing 
 
 A basic help page can be accessed by typing `dareupdate help` into the command line:
 
-![image](https://user-images.githubusercontent.com/67438911/214611483-99a50c06-1eb5-4fe4-89bc-c3dc9f245497.png)
+![image](https://user-images.githubusercontent.com/67438911/220165730-845662f5-eb69-41cb-ac62-41dfe4cd3f2e.png)
 
 ## Command Line Option Overview
 
@@ -14,7 +14,7 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 
 **Syntax**: `sudo dareupdate -i "AppName"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing an Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dare.tech/applications/). Ensure you include the quotes when defining the App installation name so that spaces are escaped in Apps which have spaces as part of the name.
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing an Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dareupdate.co/). Ensure you include the quotes when defining the App installation name so that spaces are escaped in Apps which have spaces as part of the name.
 
 ### Force App Updates
 
@@ -45,6 +45,12 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 **Syntax**: `sudo dareupdate -u check`
 
 **Description**: This option is useful when testing update workflows as it tells DARE Update to check for and download any available App updates. This is the option that is automatically run in the background every hour which either silently installs or caches any available updates. If you are testing scheduled or forced update workflows, ensure that the App you want to be prompted to update is open when you run this, otherwise the App will be silently updated immediately after the update has downloaded and no prompts will be displayed.
+
+### Validate an App Installation Format
+
+**Syntax**: `dareupdate -c "appName"`
+
+**Description**: Outputs whether the defined App installation format is valid. This is not for general use and is utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when validating if the defined App is valid before proceeding and marking the App for a forced update. For App installation formats, see the online [App Catalog](https://dareupdate.co/).
 
 ### Show Help
 
