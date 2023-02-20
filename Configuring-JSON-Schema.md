@@ -60,9 +60,7 @@ Note: If DARE Update finds no preferences configuration profile, the default beh
 
 ## Run Limitation Options
 
-_Note: This preference dictionary is unique to the Scheduled Update dictionary._
-
-You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured.
+You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured for Scheduled Updates. The same options are also available in the Forced Updates dictionary to allow you to define Forced Update run limitations.
 
 A checkbox is available and by default ticked for each day of the week. If there is a particular day of the week you want to ensure update prompts are never displayed to the user, simply uncheck the box next to the day. This is useful when using the **Specify Patch Frequency** option, or when specifying a patch day with the **Missed Update Prompts** option checked.
 
@@ -182,6 +180,10 @@ When customising prompt text, ensure that you customise the text on each of the 
 
     * **Multiple Apps Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>![image](https://user-images.githubusercontent.com/67438911/213244270-97b557bb-9059-4c17-8c3c-0e5ddd1f3d5a.png)
 
+    * **Single App Self Service Quit Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there is 1 pending App update which requires a quit
+
+    * **Multiple App Self Service Quit Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there are multiple pending App updates which require a quit
+
 * **Keys relating to custom text on prompts shown when Apps require a Log Out to update**
 
     * **Single App Initial Log Out Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are available
@@ -193,6 +195,11 @@ When customising prompt text, ensure that you customise the text on each of the 
     * **Multiple Apps Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/213244850-475c1bf6-a85a-4378-a566-b2be58f6ddc9.png)
 
+    * **Single App Self Service Log Out Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there is 1 pending App update which requires a Log Out
+
+    * **Multiple App Self Service Log Out Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there are multiple pending App updates which require a Log Out
+
+
 When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the [Custom Message Variables wiki](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference).
 
 _Note: When configuring custom forced update messages, the single and multiple App options are not present. This is because forced updates are run on an individual App basis, so the prompts are always single App prompts_
@@ -202,6 +209,12 @@ _Note: When configuring custom forced update messages, the single and multiple A
 Use this preference to change the label on the button used to defer updates
 
 ![image](https://user-images.githubusercontent.com/67438911/213246343-19d930c5-f2cb-46a2-87b9-886136b6f004.png)
+
+## Custom Self Service Skip Button
+
+Use this preference to change the label on the button used to skip updates if a user decides to back out of the update after initiating the Self Service Application Updates policy
+
+![image](https://user-images.githubusercontent.com/67438911/220188363-c8cc5592-15c4-468a-88f3-f238641b182e.png)
 
 ## Custom Update Button
 
