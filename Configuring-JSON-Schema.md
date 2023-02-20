@@ -128,13 +128,21 @@ The below example demonstrates this feature using an alert icon:
 
 ![image](https://user-images.githubusercontent.com/67438911/213229375-095be123-a818-43cb-91c3-c2fa3525eabc.png)
 
-## Custom Initial Prompt Size & Custom Grace Period Prompt Size
+## Custom Prompt Sizes
+
+The following prompt sizes can be customised:
+* **Custom Initial Prompt Size** - The prompt shown when deferrals are available (Available in the Scheduled and Forced Updates dictionaries)
+* **Custom Grace Period Prompt Size** - The prompt shown when deferrals are not available or not configured (Available in the Scheduled and Forced Updates dictionaries)
+*  **Custom Self Service Prompt Size** - The prompt shown when a user initiated the Self Service Application Updates policy (Available in the Scheduled Update dictionary)
 
 The default size of the update prompts is preconfigured to provide enough space to display the default update prompt text. If you choose to change the default prompt text, you may find the prompt size becomes either too small or too large. If the prompt is too large you will notice a lot of white space, if the prompt is too small you will notice that you need to scroll to read all of the text.
 
-To remediate this, use the **Custom Initial Prompt Size** preference to adjust the size of the initial prompts shown when deferrals are available, and the **Custom Grace Period Prompt Size** preference to adjust the size of the grace period prompts shown when there are either no available or configured deferrals.
+To remediate this, use the custom prompt size preferences listed above to adjust the size of various prompts displayed to users.
+
+**Important:** When using [Vertical List Mode](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#app-list-type) as the app list option, DARE Update automatically adds on the required prompt height to your custom prompt height to allow enough space for the App list to be shown beneath the prompt message. When configuring your custom prompt size, first switch the [App List Type](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#app-list-type) to the **Horizontal List** option, and ensure your prompt message fits perfectly into the custom prompt size. Once you are happy with the size, change the App list type back to **Vertical List Mode**.
 
 ![image](https://user-images.githubusercontent.com/67438911/213230188-b1ecf7af-699e-4ea3-a8a2-f798b2669c17.png)
+
 
 ## Custom Single App Title
 
