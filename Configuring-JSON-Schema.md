@@ -271,13 +271,17 @@ The default position of this prompt is the top right corner of the screen. This 
 
 ![image](https://user-images.githubusercontent.com/67438911/213285470-e52153ec-e1ea-4a19-a749-cca10c659946.png)
 
-## Quit Update Progress Prompt Focus
+## Update Progress Prompt Behaviour
 
-This preference determines whether the update progress prompt takes focus over other Apps whilst updates are running. We recommend leaving this as the default option of false so that users can work in other Applications without being interrupted by the update progress prompt. With this option set as false, the prompt will only come back to the foreground if the user attempts to launch an App that is currently being updated, but subsequently other Apps can then still regain focus for the rest of the update.
+This dropdown determines whether to display an update progress prompt during updates, and if so, determines whether the update progress prompt takes focus over other Apps whilst updates are running. 
 
-Alternatively, set this as true to ensure the update progress prompt is always visible in front of other running Apps during updates.
+The default value is **Prompt without focus**. This option shows an update progress prompt during updates, but ensures that other Apps can pull focus over the prompt. With this option selected, the only time the prompt pulls focus is if a user attempts to open an App that is being updated. 
 
-![image](https://user-images.githubusercontent.com/67438911/213286318-9cbfa2d1-d8cc-494e-b427-d2b523336036.png)
+**Prompt with focus** ensures that the update progress prompt always takes priority over any other Apps the user is using during updates (not recommended).
+
+**Don't Show a prompt** ensures no update progress prompt is displayed, but a reminder prompt will be displayed to the user if they attempt to open an app which is being updated.
+
+![image](https://user-images.githubusercontent.com/67438911/220180253-c4e409d6-9b21-4cea-ad13-7b562e51e03f.png)
 
 ## Update Progress Prompt Overlay Icon
 
