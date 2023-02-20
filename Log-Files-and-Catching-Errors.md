@@ -1,7 +1,3 @@
-## Log Files
-
-The below files are the two main log files associated with DARE Update and should be referred to during troubleshooting. If you log a support case with us relating to DARE Update, you may be asked to send a copy of both log files.
-
 ### DARE Update Agent Logs
 
 **Path**: `/var/log/DAREUpdate.log`
