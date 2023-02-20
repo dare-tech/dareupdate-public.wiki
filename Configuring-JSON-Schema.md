@@ -31,7 +31,7 @@ First, use the **Run Limitation Option** dropdown to define a method of frequent
 
 When you select one of these two options, preferences that relate to each option automatically populate.
 
-![RunLimitations](https://user-images.githubusercontent.com/67438911/213180240-b823d2ac-7b79-40d9-8f02-9eb483f9b19f.gif)
+![FrequencyPrefs](https://user-images.githubusercontent.com/67438911/220172305-9bcd93ff-871b-4219-81f4-f36c50273d68.gif)
 
 * **Specify Patch Day Preferences**
 
