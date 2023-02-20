@@ -1,4 +1,4 @@
-### DARE Update Agent Logs
+## DARE Update Agent Logs
 
 **Path**: `/var/log/DAREUpdate.log`
 
@@ -12,7 +12,7 @@ The image below demonstrates log output that may be seen during a failed App ins
 
 The log is stored in the `/var/log` directory to make it convenient to access via the Log Reports section in the macOS Console App.
 
-### DARE Update Framework Logs
+## DARE Update Framework Logs
 
 **Path**: `/Library/Application Support/DARE/Logs/UpdateFramework.log`
 
