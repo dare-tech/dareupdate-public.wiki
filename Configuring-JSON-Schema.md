@@ -176,13 +176,14 @@ When customising prompt text, ensure that you customise the text on each of the 
 
     * **Multiple Apps Initial Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are available
 
-    * **Single App Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
-
-    * **Multiple Apps Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>![image](https://user-images.githubusercontent.com/67438911/213244270-97b557bb-9059-4c17-8c3c-0e5ddd1f3d5a.png)
-
     * **Single App Self Service Quit Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there is 1 pending App update which requires a quit
 
     * **Multiple App Self Service Quit Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there are multiple pending App updates which require a quit
+
+    * **Single App Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
+
+    * **Multiple Apps Grace Period Quit Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br><img width="409" alt="image" src="https://user-images.githubusercontent.com/67438911/220209031-8e7e397f-448e-4288-ad5f-10541f4b6f4a.png">
+
 
 * **Keys relating to custom text on prompts shown when Apps require a Log Out to update**
 
@@ -190,14 +191,13 @@ When customising prompt text, ensure that you customise the text on each of the 
 
     * **Multiple Apps Initial Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are available
 
-    * **Single App Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
-
-    * **Multiple Apps Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br>
-![image](https://user-images.githubusercontent.com/67438911/213244850-475c1bf6-a85a-4378-a566-b2be58f6ddc9.png)
-
     * **Single App Self Service Log Out Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there is 1 pending App update which requires a Log Out
 
     * **Multiple App Self Service Log Out Prompt Message**: This message will be displayed on the prompt shown when a user initiates the Self Service Application Updates policy and there are multiple pending App updates which require a Log Out
+
+    * **Single App Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there is 1 pending App update and deferrals are either not available or not configured
+
+    * **Multiple Apps Grace Period Log Out Prompt Message**: This message will be displayed on the prompt shown when there are multiple App updates pending and deferrals are either not available or not configured<br><br><img width="426" alt="image" src="https://user-images.githubusercontent.com/67438911/220209253-b3f09154-1097-4aee-86e2-710369c82480.png">
 
 
 When customising the text for update prompts, variables can be utilised to include information such as deferral information, App names, button labels etc. For all variables available, see the [Custom Message Variables wiki](https://github.com/dare-tech/dareupdate-public/wiki/Custom-Prompt-Text-Variable-Reference).
