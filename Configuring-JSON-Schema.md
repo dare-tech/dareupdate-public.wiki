@@ -227,19 +227,19 @@ The default value is 20 seconds. If you find this too aggressive, you can change
 
 ![image](https://user-images.githubusercontent.com/67438911/213254139-99000d32-ef18-40dd-96ff-429f0cd39025.png)
 
-## Acceptable App Use Bundle IDs
+## Do Not Disturb Applications
 
-Use this preference to define any Apps which if detected as being in the foreground will cause the update prompt to skip. It is recommended that you configure this preference adding in any video conferencing or presentation software used across your estate so that users don't get prompted to update whilst on a conference call or when presenting.
+Use this preference to define any Apps which if detected as being in the foreground will cause the update prompt to skip. It is recommended that you configure this preference and add any video conferencing or presentation software used across your estate. This will ensure that users don't get prompted to update whilst on a conference call or when presenting.
 
 To define an App, you must first get the bundle identifier of the App. To do so, paste the following command into Terminal on a macOS computer that has the App installed, replacing "zoom.us.app" with the name of the App you want to define:
 
 `defaults read /Applications/zoom.us.app/Contents/Info.plist CFBundleIdentifier`
 
-Press enter, then copy the resulting bundle identifier to your clipboard and paste it into the **Acceptable App Use Bundle ID** preference. You can add as many App bundle identifiers as you require by clicking the **Add Acceptable App Use Bundle ID** button.
+Press enter, then copy the resulting bundle identifier to your clipboard and paste it into the **Do Not Disturb Application Bundle ID** preference. You can add as many App bundle identifiers as you require by clicking the **Add Do Not Disturb Application Bundle ID** button.
 
 ![image](https://user-images.githubusercontent.com/67438911/213271559-a7c36e71-0963-43b2-97fe-2e1dd950f326.png)
 
-## Acceptable Camera Usage
+## Do Not Disturb Camera Usage
 
 Use this preference to ensure that if the camera is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst on conference calls.
 
@@ -247,7 +247,7 @@ Use this preference to ensure that if the camera is detected as being actively i
 
 _Note: Apple Silicon Macs running prior to macOS 13 Ventura will not respect this setting. This is due to a macOS bug relating to Apple Silicon which has been resolved starting with macOS 13. To resolve this issue for Apple Silicon Macs, upgrade to macOS 13 Ventura._
 
-## Acceptable Screen Sharing Usage
+## Do Not Disturb Screen Sharing
 
 Use this preference to ensure that if screen sharing is detected as being actively in use, the update will be skipped. We recommend setting this as True to ensure that users are not interrupted whilst sharing their screen on conference calls or whilst recording their screen.
 
