@@ -60,7 +60,7 @@ Note: If DARE Update finds no preferences configuration profile, the default beh
 
 ## Run Limitation Options
 
-You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured for Scheduled Updates. The same options are also available in the Forced Updates dictionary to allow you to define Forced Update run limitations.
+You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured for Scheduled Updates. The same options are also available in the Forced Updates dictionary to allow you to limit when DARE Update is permitted to prompt users to update any Apps that have been marked for forced updates. 
 
 A checkbox is available and by default ticked for each day of the week. If there is a particular day of the week you want to ensure update prompts are never displayed to the user, simply uncheck the box next to the day. This is useful when using the **Specify Patch Frequency** option, or when specifying a patch day with the **Missed Update Prompts** option checked.
 
