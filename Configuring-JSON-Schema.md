@@ -58,6 +58,29 @@ When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Windo
 
 Note: If DARE Update finds no preferences configuration profile, the default behaviour is to prompt users to update **once every week** with **single prompt mode** enabled. 
 
+## Run Limitation Options
+
+_Note: This preference dictionary is unique to the Scheduled Update dictionary._
+
+You can use the Run Limitation Options dictionary to apply exclusions to the frequency options you previously configured.
+
+A checkbox is available and by default ticked for each day of the week. If there is a particular day of the week you want to ensure update prompts are never displayed to the user, simply uncheck the box next to the day. This is useful when using the **Specify Patch Frequency** option, or when specifying a patch day with the **Missed Update Prompts** option checked.
+
+![image](https://user-images.githubusercontent.com/67438911/220178292-b4123668-b5d6-4d96-836c-119f80e54e36.png)
+
+_Note: If you have specified a weekly patch day, and that patch day is then unchecked in the run limitation options, the run limitation for that day will be ignored and the user will still be prompted to update on the configured patch day._
+
+Each day also offers the option to define an allowed update time window. Selecting an allowed time window means that whenever DARE Update runs outside of that window, update prompts will be skipped and DARE Update will exit with no further action.
+
+By default, the start time is 12.00am and the end time is 11.59pm, but you can easily change this on a per-day basis by modifying the values in the fields. 
+
+In the below example, update prompts are only allowed between 9am and 5pm on Tuesdays:<br>
+![image](https://user-images.githubusercontent.com/67438911/220179284-ef55d0e1-241d-4057-9ef9-0084405bbba8.png)
+
+If you want to define an exclusion time window, e.g., do not prompt between 2pm and 4pm but allow prompts for the rest of the day, simply reverse the timestamps as shown below:<br>
+![image](https://user-images.githubusercontent.com/67438911/220179445-1d86bb3a-c707-449b-940a-7b3dd64bf367.png)
+
+
 ## Deferral Options
 
 _Note: This preference dictionary is unique to the Scheduled Update dictionary. Deferral options for Forced Updates are configured when [marking Apps for forced updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates#marking-apps-for-forced-updates)._
