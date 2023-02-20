@@ -24,11 +24,11 @@ The log is stored in the `/var/log` directory to make it convenient to access vi
 
 Errors, warnings etc are also outputted to their own dedicated logs (errors.log, warnings.log etc) to make different types of log messages easier to find than filtering through the main update framework log.
 
-## User Facing Errors
+## User-facing Errors
 
 Whenever the DARE Update agent runs, it first completes a series of error checks and will only proceed if no errors were encountered.
 
-The two user-initiated features of DARE Update (Self Service Updates and Application Installs) will display an error to the user if they are unable to execute due to an error. Below is an example of a user facing error:
+The two user-initiated features of DARE Update (Self Service Updates and Application Installs) will display an error to the user if they are unable to execute due to an error. Below is an example of a user-facing error:
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/67438911/220153109-34f5e171-4eb2-4963-ae26-e20844cd321c.png">
 
