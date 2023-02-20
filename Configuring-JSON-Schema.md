@@ -15,42 +15,47 @@ Note: The first two preference dictionaries within Scheduled Updates (Run Limita
 
 ![image](https://user-images.githubusercontent.com/67438911/213165956-4efdada6-8afd-4e1c-b8e4-a50f382f0832.png)
 
-## Run Limitations
+## Run Frequency Options
 
 _Note: This preference dictionary is unique to the Scheduled Update dictionary._
 
-Although the scheduled cached update check is run on a frequent basis every day, the preferences in the Run Limitations dictionary ensure that users are only prompted to install updates on a specified frequency, e.g., once every week.
+Although the scheduled cached update check is run on a frequent basis every day, the preferences in the Run Frequency Options dictionary ensure that users are only prompted to install updates on a specified frequency, e.g., once every week.
 
-First, use the **Run Limitation Option** dropdown to define a method of frequently prompting users to update. 
+First, use the **Run Frequency Option** dropdown to define a method of frequently prompting users to update. 
 
-![image](https://user-images.githubusercontent.com/67438911/213170885-9b512941-21ce-4016-a5ce-5a28a760e323.png)
-
-* **Specify Patch Day**: Select this option if you want to specify a day of each week to prompt users if they have pending updates, e.g., every Thursday.
+![image](https://user-images.githubusercontent.com/67438911/220175119-b2a7860f-e533-4aca-8b36-b0084ffdccc7.png)
 
 * **Specify Patch Frequency**: Select this option if you prefer not to tie the updates to a specified weekday and instead run updates on a recurring frequency, e.g., once every day, once every week etc.
+
+* **Specify Recurring Patch Day**: Select this option if you want to specify a day of each week to prompt users if they have pending updates, e.g., every Tuesday.
 
 When you select one of these two options, preferences that relate to each option automatically populate.
 
 ![FrequencyPrefs](https://user-images.githubusercontent.com/67438911/220172305-9bcd93ff-871b-4219-81f4-f36c50273d68.gif)
-
-* **Specify Patch Day Preferences**
-
-     * **Patch Day**: Use this dropdown to select a day of the week to prompt users to update when updates are pending<br>
-![image](https://user-images.githubusercontent.com/67438911/213172260-ba1e9f1a-c5ad-4884-a799-e2c251aa549f.png)
-
-     * **Missed Update Prompts**: Selecting this option ensures that if a computer is offline on the defined weekly patch day, the user can be prompted to update at the next available opportunity as opposed to waiting until the next patch day. Leave this unchecked if you prefer to ensure that prompts are only ever displayed on the configured patch day<br>
-![image](https://user-images.githubusercontent.com/67438911/213181393-863b54df-1723-4fe6-a3e0-f3e122ef15e6.png)
-
-     * **Single Patch Day Prompt**: This option helps you determine how frequently users are prompted to update on the configured patch day when they defer the update. Checking this option ensures that when a user defers the update, they won't get prompted to update until the following week on the configured patch day. If you prefer to prompt the user to update on a recurring basis on the configured patch day (by default every 3 hours), leave this option unchecked<br>
-![image](https://user-images.githubusercontent.com/67438911/213182885-fbf2eaf9-271c-4de5-856e-2d8dc4c8a5b2.png)
 
 * **Specify Patch Frequency Preferences**
 
      * **Frequency to prompt users**: Use this dropdown to select how often you want to prompt users to update<br>
 ![image](https://user-images.githubusercontent.com/67438911/213183883-c6e32cfc-9edc-404b-b441-016b62f79de1.png)
 
-     * **Single Prompt Mode**: This option determines how DARE Update should behave if the user defers the update. Leaving this option checked will ensure that if the user defers the update, they will not get prompted to update again until the configured frequency has elapsed again, e.g., one week later. Leave this unchecked if you prefer to prompt the user on a recurring basis after deferring (by default every 3 hours) until the update is installed<br>
-![image](https://user-images.githubusercontent.com/67438911/213184590-a3d64c9e-cc9b-4cbb-8dae-3c8a5c24cdab.png)
+     * **Frequency Elapsed Behaviour**: This dropdown determines how DARE Update should behave if the user defers the update. Selecting the Single Prompt Mode option will ensure that if the user defers the update, they will not get prompted to update again until the configured frequency has elapsed again, e.g., one week later. Alternatively, select Recurring Prompt Mode if you prefer to prompt the user on a recurring basis after deferring until the update is installed.<br>
+![image](https://user-images.githubusercontent.com/67438911/220173831-d32c5498-2d7e-4fc6-aca9-84cb84778be4.png)<br>
+When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Window (Patch Frequency)** field appears and allows you to define a minimum deferral period in minutes.<br>
+![image](https://user-images.githubusercontent.com/67438911/220173653-cabda1eb-8129-4fb4-bf11-3e03e59cc75f.png)
+
+* **Specify Patch Day Preferences**
+
+     * **Patch Day**: Use this dropdown to select a day of the week to prompt users to update when updates are pending<br>
+![image](https://user-images.githubusercontent.com/67438911/220174182-f7e55580-d9c8-41b0-a4a5-c8602311b095.png)
+
+     * **Missed Update Prompts**: Selecting this option ensures that if a computer is offline on the defined weekly patch day, the user can be prompted to update at the next available opportunity as opposed to waiting until the next patch day. Leave this unchecked if you prefer to ensure that prompts are only ever displayed on the configured patch day<br>
+![image](https://user-images.githubusercontent.com/67438911/213181393-863b54df-1723-4fe6-a3e0-f3e122ef15e6.png)
+
+     * **Patch Day Prompt Frequency**: This dropdown helps you determine how frequently users are prompted to update on the configured patch day when they defer an update. Selecting the Single Prompt Mode option ensures that when a user defers the update, they won't get prompted to update until the following week on the configured patch day. If you prefer to prompt the user to update on a recurring basis on the configured patch day, select the Recurring Prompt Mode option<br>
+![image](https://user-images.githubusercontent.com/67438911/220174520-bac82671-2a85-4a44-b615-611e79adb5fc.png)<br>
+When selecting Recurring Prompt Mode, the **Recurring Prompt Mode Deferral Window (Patch Day)** field appears and allows you to define a minimum deferral period in minutes.<br>
+![image](https://user-images.githubusercontent.com/67438911/220174627-92380a86-25b9-4337-8ec9-99bb595c1221.png)
+
 
 ## Deferral Options
 
