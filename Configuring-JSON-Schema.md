@@ -128,7 +128,7 @@ The below example demonstrates this feature using an alert icon:
 
 ## Custom Prompt Sizes
 
-The following prompt sizes can be customised:
+The following prompt sizes can be customised via unique preference keys:
 * **Custom Initial Prompt Size** - The prompt shown when deferrals are available (Available in the Scheduled and Forced Updates dictionaries)
 * **Custom Grace Period Prompt Size** - The prompt shown when deferrals are not available or not configured (Available in the Scheduled and Forced Updates dictionaries)
 *  **Custom Self Service Prompt Size** - The prompt shown when a user initiated the Self Service Application Updates policy (Available in the Scheduled Update dictionary)
