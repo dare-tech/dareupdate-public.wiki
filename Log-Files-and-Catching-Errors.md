@@ -12,7 +12,7 @@ The update framework has a separate dedicated log file which it writes all event
 
 The image below demonstrates log output that may be seen during a failed App install. The highlighted text is from the update framework log, everything else is output from the DARE Update agent.
 
-![image](https://user-images.githubusercontent.com/67438911/220139325-9dd4eec6-877d-412f-a8d4-50b64145d4cd.png)
+![image](https://user-images.githubusercontent.com/67438911/220142018-c12a2f09-2246-4a84-b351-eb19f2457af9.png)
 
 The log is stored in the `/var/log` directory to make it convenient to access via the Log Reports section in the macOS Console App.
 
