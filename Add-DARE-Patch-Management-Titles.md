@@ -17,5 +17,5 @@ The DARE Update patch source is also useful for tracking which versions of DARE 
 
 You will then be able to add all App titles available in the DARE Update patch title source in Jamf Pro by navigating to **Computers > Patch Management > New** then select the desired App from the DARE Update list.
 
-![image](https://user-images.githubusercontent.com/67438911/214830157-a1724b05-96f7-419b-bf67-b0afc0c3828c.png)
+![image](https://user-images.githubusercontent.com/67438911/214835535-f9c29c92-315b-40bc-a4a0-25b52e7a0f39.png)
 
