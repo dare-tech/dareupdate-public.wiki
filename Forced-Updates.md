@@ -26,4 +26,10 @@ _Note: Before proceeding, ensure you have added the latest [Install or Update sc
 
 ## User Experience
 
-The below video outlines the user experience of a forced update when the App is in use and needs to quit.
+* The below prompt is a typical prompt shown when Firefox has been marked for a forced update and an update is required for Firefox. Deferrals have been configured for the forced update<br><br><img width="498" alt="image" src="https://user-images.githubusercontent.com/67438911/220708863-ed132bfc-c994-4c42-93ac-26e1abb2a011.png">
+
+* The below prompt is shown during the forced update when the update progress prompt is enabled<br><br><img width="560" alt="image" src="https://user-images.githubusercontent.com/67438911/220708966-74411b5f-9e64-4f82-a38c-891656a80afa.png">
+
+* The below prompt is shown after a forced updated when the display complete prompt setting is enabled<br><br><img width="566" alt="image" src="https://user-images.githubusercontent.com/67438911/220709092-635b1517-9585-4288-a297-fa8a1e80d6a3.png">
+
+
