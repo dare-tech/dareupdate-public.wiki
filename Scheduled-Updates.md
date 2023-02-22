@@ -17,12 +17,11 @@ On a regular daily interval, the DARE Update agent runs a scheduled cached updat
 
 Although the majority of the Apps in our catalog can quit and update within the user session, there are a select few which require a Log Out in order to update. Apps which prompt for a restart, or Apps which are kept running by daemons and cannot be safely updated whilst running are examples of Apps that would cause the user to be prompted to Log Out as opposed to quitting the Apps. 
 
-To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dare.tech/applications/), and locate the **Logout Required** column.
+To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dareupdate.co), and locate the **Logout Required** column.
 
-![image](https://user-images.githubusercontent.com/67438911/212689758-163363dc-4c5a-49ad-935a-0dfac5955930.png)
+<img width="628" alt="image" src="https://user-images.githubusercontent.com/67438911/220640629-83869a61-2237-41fb-b9fa-3df8cb1e47cd.png">
 
-
-### User Experience
+## User Experience
 
 * The below prompt is the initial scheduled update prompt shown when deferrals are configured and available<br><br><img width="657" alt="image" src="https://user-images.githubusercontent.com/67438911/220638253-552f8466-33fd-4094-9ca2-8f74490f3a34.png">
 
@@ -31,6 +30,15 @@ To see which Apps require a Log Out, navigate to our online [Application Catalog
 * The below prompt is shown when the show update progress prompt setting is configured during updates<br><br><img width="566" alt="image" src="https://user-images.githubusercontent.com/67438911/220639099-5eb0befb-39e9-4cda-a3e7-b7adecf36603.png">
 
 * The below prompt is shown when the display complete message setting is configured once all Apps have successfully updated<br><br><img width="564" alt="image" src="https://user-images.githubusercontent.com/67438911/220639459-664836a3-2a25-4ba6-a13b-0e1028b0ee72.png">
+
+### Log Out Updates User Experience
+
+* The below prompt is shown when one or more pending updates require a Log Out to update. In this case, DSS Player requires a restart after any updates are installed, so the user is prompted to log out<br><br><img width="523" alt="image" src="https://user-images.githubusercontent.com/67438911/220656678-1ce16f25-450e-436d-8aab-9f5c5b0a0742.png">
+
+* The below prompt shows the update progress prompt overlayed on the login window after the user selects Log Out on the previous prompt<br><br><img width="1238" alt="image" src="https://user-images.githubusercontent.com/67438911/220658254-d7a252dc-96fc-435c-8b52-f48823685d1b.png">
+
+* In this case DSS Player requires a restart, so the final step of the process is to restart the computer, after which the user can log back in and all Apps are up to date<br><br>
+<img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658528-e7e6db26-7abc-4827-9a58-957e32969c91.png"><br><br><img width="658" alt="image" src="https://user-images.githubusercontent.com/67438911/220658638-7ea25ef5-8408-4111-9f9a-2bc6853204b4.png"><br><br><img width="918" alt="image" src="https://user-images.githubusercontent.com/67438911/220658715-4094106a-f29f-472d-9c1a-998cdbfabd48.png">
 
 
 
