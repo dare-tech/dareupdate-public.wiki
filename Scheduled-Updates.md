@@ -38,7 +38,7 @@ To see which Apps require a Log Out, navigate to our online [Application Catalog
 * The below prompt shows the update progress prompt overlayed on the login window after the user selects Log Out on the previous prompt<br><br><img width="1238" alt="image" src="https://user-images.githubusercontent.com/67438911/220658254-d7a252dc-96fc-435c-8b52-f48823685d1b.png">
 
 * In this case DSS Player requires a restart, so the final step of the process is to restart the computer, after which the user can log back in and all Apps are up to date<br><br>
-<img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658528-e7e6db26-7abc-4827-9a58-957e32969c91.png"><br><br><img width="658" alt="image" src="https://user-images.githubusercontent.com/67438911/220658638-7ea25ef5-8408-4111-9f9a-2bc6853204b4.png"><br><br><img width="918" alt="image" src="https://user-images.githubusercontent.com/67438911/220658715-4094106a-f29f-472d-9c1a-998cdbfabd48.png">
+<img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658528-e7e6db26-7abc-4827-9a58-957e32969c91.png"><br><br><img width="658" alt="image" src="https://user-images.githubusercontent.com/67438911/220658638-7ea25ef5-8408-4111-9f9a-2bc6853204b4.png">
 
 
 
