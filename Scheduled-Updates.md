@@ -24,6 +24,14 @@ To see which Apps require a Log Out, navigate to our online [Application Catalog
 
 ### User Experience
 
-The below user experience video demonstrates a typical user prompt displayed to the user when there are a number of Apps that need to quit to update.
+* The below prompt is the initial scheduled update prompt shown when deferrals are configured and available<br><br><img width="657" alt="image" src="https://user-images.githubusercontent.com/67438911/220638253-552f8466-33fd-4094-9ca2-8f74490f3a34.png">
 
-[![Click for User Experience](https://user-images.githubusercontent.com/67438911/212687768-4f1d65f3-206c-4343-883b-396a1dc2cbe9.png)](https://user-images.githubusercontent.com/67438911/212686122-12fd4a09-a58f-4662-8ce5-5c5a8d19e0ff.mp4)
+* The below prompt is the grace period prompt shown when deferrals are not available<br><br><img width="666" alt="image" src="https://user-images.githubusercontent.com/67438911/220638814-005a7a69-671e-488c-b47d-3b62079c8ead.png">
+
+* The below prompt is shown when the show update progress prompt setting is configured during updates<br><br><img width="566" alt="image" src="https://user-images.githubusercontent.com/67438911/220639099-5eb0befb-39e9-4cda-a3e7-b7adecf36603.png">
+
+* The below prompt is shown when the display complete message setting is configured once all Apps have successfully updated<br><br><img width="564" alt="image" src="https://user-images.githubusercontent.com/67438911/220639459-664836a3-2a25-4ba6-a13b-0e1028b0ee72.png">
+
+
+
+
