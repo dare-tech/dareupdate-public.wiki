@@ -2,7 +2,7 @@ Pending App updates can also be installed on-demand by the user via Jamf Self Se
 
 The default [Scheduled Update](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) prompts inform the user of this feature when the user has deferrals remaining.
 
-![image](https://user-images.githubusercontent.com/67438911/212737057-ddb26b5f-4e55-441d-afb6-529ed663690d.png)
+<img width="635" alt="image" src="https://user-images.githubusercontent.com/67438911/220936035-68c5126a-e061-4504-aff9-0994596f2dce.png"><br><br>
 
 The Self Service feature is a command line option included in the DARE Update agent. The **DARE Update - Install or Update** script is used to create the Self Service policy. For full instructions on creating the Self Service policy, see the [deployment wiki](https://github.com/dare-tech/dareupdate-public/wiki/Self-Service-Policy).
 
