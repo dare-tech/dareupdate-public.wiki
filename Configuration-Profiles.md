@@ -3,7 +3,7 @@
 There are 3 configuration profiles that must be configured and pushed out to your estate prior to the DARE Update installer being deployed.
 
 ## License Configuration Profile<br>
-This stores your customer-specific access keys for DARE Update. Without this profile, your devices will be unable to connect into our Content Delivery Network to download available updates. The profile also includes some important configuration relating to the behaviour of the update framework responsible for downloading and installing updates.
+This stores your customer-specific access keys for DARE Update. Without this profile, your devices will be unable to connect into our cloud bucket to download available updates. The profile also includes some important configuration relating to the behaviour of the update framework responsible for downloading and installing updates.
 
 **Deploying the License Configuration Profile**
 
