@@ -28,7 +28,7 @@ The two user-initiated features of DARE Update (Self Service Updates and Applica
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/67438911/220153109-34f5e171-4eb2-4963-ae26-e20844cd321c.png">
 
-The error prompt includes a relevant error code, allowing the end user to pass the error code to the administrator to easily identify the cause of the issue without needing to look through log files.
+The error prompt includes a relevant error code, allowing the end user to pass the error code to the administrator who can then easily identify the cause of the issue without having to look through the DARE Update log file.
 
 Use the below error code reference table to determine the cause and fix for the error.
 
