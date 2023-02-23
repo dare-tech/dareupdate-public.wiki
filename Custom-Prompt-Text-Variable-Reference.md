@@ -1,4 +1,6 @@
-When specifying custom prompt messages, please refer to the below table of available variables:
+If you choose to customise the text on any of the update prompts, you can use variables to include important information such as deferrals remaining, configured grace periods etc as part of your custom message.
+
+Use the below reference guide when configuring custom update prompt messages.
 
 | Variable Name      | Description |
 | -----------        | ----------- |
