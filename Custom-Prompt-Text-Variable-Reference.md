@@ -9,9 +9,9 @@ Use the below reference guide when configuring custom update prompt messages.
 | updateButton      | Displays the update button label       |
 | logOutButton  | Displays the Log Out button label        |
 | deferButton  | Displays the Defer button label        |
-| deferCount  | Displays the number of remaining deferrals        |
-| updateCount  | Displays the number of pending cached updates       |
-| appName  | Displays the name of the App with a pending update when only 1 App update is pending     |
+| deferCount  | Displays the number of remaining deferrals the user is allowed        |
+| updateCount  | Displays the number of pending App updates       |
+| appName  | When only one App has a pending update, this variable displays the name of the App which has the pending update     |
 | appList  | Displays a comma separated list of Apps when more than one App has a pending update       |
 | gracePeriod  | Displays the configured grace period. Note: there is no requirement to specify minutes/hours after the variable as this is already included as part of the variable      |
 
