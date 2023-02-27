@@ -8,8 +8,7 @@ The next step in the deployment process is to upload the latest version of the D
 ![image](https://user-images.githubusercontent.com/67438911/212325710-517bd2f4-3028-42a6-bd5c-4504c1be0a3b.png)<br>
 ![image](https://user-images.githubusercontent.com/67438911/212325942-d72eacde-3235-4d8a-bbd0-6174813f2c52.png)
 
-3. Set the DARE Update as the category from the **Category** dropdown, then click **Choose File** and select the DARE Update installer PKG you downloaded in the first step, then click **Save**<br><br>
-<img width="654" alt="image" src="https://user-images.githubusercontent.com/67438911/221536951-6137fe88-9320-42d4-8387-0bb540b41a32.png">
+3. Set the DARE Update as the category from the **Category** dropdown, then click **Choose File** and select the DARE Update installer PKG you downloaded in the first step, then click **Save**<br><br><img width="654" alt="image" src="https://user-images.githubusercontent.com/67438911/221536951-6137fe88-9320-42d4-8387-0bb540b41a32.png">
 
 
 ***
