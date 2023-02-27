@@ -2,8 +2,7 @@ The next step in the deployment process is to upload the latest version of the D
 
 **Uploading the DARE Update Installer**
 
-1. Navigate to the [DARE Update Releases](https://github.com/dare-tech/dareupdate-public/releases) page, then under the version marked as **Latest**, click the installer PKG link under **Assets**<br><br>
-![image](https://user-images.githubusercontent.com/67438911/212324409-02783d6a-a0a2-4c05-ae2f-33012d6a8327.png)
+1. Navigate to the [DARE Update Releases](https://github.com/dare-tech/dareupdate-public/releases) page, then under the version marked as **Latest**, click the installer PKG link under **Assets**<br><br><img width="908" alt="image" src="https://user-images.githubusercontent.com/67438911/221536426-5925e07a-a1c8-467f-99e7-47ffb5053bd0.png">
 
 2. In Jamf Pro, navigate to **Settings > Computer Management > Packages** and click **New**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212325710-517bd2f4-3028-42a6-bd5c-4504c1be0a3b.png)<br>
