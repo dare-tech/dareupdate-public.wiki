@@ -14,7 +14,7 @@ The Self Service feature is a command line option included in the DARE Update ag
 
 * If an update is required, users see a prompt like the Microsoft Excel update prompt below. If the user skips the update at this point, any remaining scheduled update deferrals are unaffected<br><br><img width="963" alt="image" src="https://user-images.githubusercontent.com/67438911/220933298-f4e5f705-3026-4f36-8379-367602ff6340.png">
 
-* If update the update progress prompt is enabled within the scheduled update settings, the user will see the below prompt during the update<br><br><img width="968" alt="image" src="https://user-images.githubusercontent.com/67438911/220915460-35783fab-a106-4d58-8587-1bb175d9219a.png">
+* If the update progress prompt is enabled within the scheduled update settings, the user will see the below prompt during the update<br><br><img width="968" alt="image" src="https://user-images.githubusercontent.com/67438911/220915460-35783fab-a106-4d58-8587-1bb175d9219a.png">
 
 
 
