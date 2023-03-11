@@ -11,7 +11,7 @@ Each dictionary has identical preference keys that serve the same purpose for sc
 
 # JSON Preference Key Guide
 
-Note: The first two preference dictionaries within Scheduled Updates (Run Limitations and Deferral Options) are required and configured by default. For the rest of the preferences, change the dropdown from **Not Configured** to **Configured** to configure the preferences.
+Note: The first three preference dictionaries within Scheduled Updates (Run Frequency, Run Limitations and Deferral Options) are required and configured by default. For the rest of the preferences, change the dropdown from **Not Configured** to **Configured** to configure the preferences.
 
 ![image](https://user-images.githubusercontent.com/67438911/213165956-4efdada6-8afd-4e1c-b8e4-a50f382f0832.png)
 
