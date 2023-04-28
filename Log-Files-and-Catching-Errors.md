@@ -18,7 +18,7 @@ The log is stored in the `/var/log` directory to make it convenient to access vi
 
 **Description**: The update framework is responsible for downloading, caching and installing updates. This occurs on a recurring hourly basis as well as when called upon by the DARE Update agent. You can use this log to view full verbose information relating to every action the update framework takes on an ongoing basis.
 
-Errors, warnings etc are also outputted to their own dedicated logs (errors.log, warnings.log etc) to make different types of log messages easier to find than filtering through the main update framework log.
+Errors, warnings etc are also outputted to their own dedicated logs (errors.log, warnings.log etc) to make different types of log messages easier to find, as opposed to filtering through the main update framework log.
 
 ## User-facing Errors
 
