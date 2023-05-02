@@ -18,7 +18,8 @@ _Note: Before proceeding, ensure you have added the latest [Install or Update sc
 4. Locate the **DARE Update - Install or Update** script and click **Add**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212701410-ac55d24f-631e-455d-90c6-87ae10745554.png)
 
-5. Set the **Installation Format** in the Application Name parameter for the App you are updating (this can be found in the [App Catalog](https://dareupdate.co)) then set **update** as the Action parameter value. Optionally, set a custom grace period and any allowed deferrals with a Minimum Deferral Window (the amount of time the allowed between deferrals) if desired<br><br><img width="912" alt="image" src="https://user-images.githubusercontent.com/67438911/220469614-b45e195f-8936-4822-b482-24011682cd44.png">
+5. Set the **Installation Format** in the Application Name parameter for the App you are updating (this can be found in the [App Catalog](https://dareupdate.co)) then set **update** as the Action parameter value. Optionally, set a custom grace period and any allowed deferrals with a Minimum Deferral Window (the amount of time the allowed between deferrals) if desired<br><br><img width="819" alt="image" src="https://user-images.githubusercontent.com/67438911/235718352-4339e9e4-ee05-4471-baa5-c2f19c915af1.png">
+
 
 
 6. Navigate to the **Scope** tab, configure your desired scoping target for the update and click **Save**<br><br>
