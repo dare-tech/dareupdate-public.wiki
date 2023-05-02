@@ -6,21 +6,21 @@ The command line options available are useful in scenarios such as when testing 
 
 A basic help page can be accessed by typing `dareupdate help` into the command line:
 
-![image](https://user-images.githubusercontent.com/67438911/220165730-845662f5-eb69-41cb-ac62-41dfe4cd3f2e.png)
+<img width="748" alt="image" src="https://user-images.githubusercontent.com/67438911/235719004-456d8d99-8ac8-4144-a9c7-bb07f00aa322.png">
 
 ## Command Line Option Overview
 
 ### Silent Application Installs 
 
-**Syntax**: `sudo dareupdate -i "AppName"`
+**Syntax**: `sudo dareupdate -i "AppIdentifier"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing a silent Application install. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dareupdate.co/)
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing a silent Application install. When calling this option via command line, replace "AppIdentifier" with the App installation identifier which can be found in our [App catalog](https://dareupdate.co/)
 
 ### Application Installs with Installation Progress
 
-**Syntax**: `sudo dareupdate -ip "AppName"`
+**Syntax**: `sudo dareupdate -ip "AppIdentifier"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when using the `install-showProgress` action to perform an Application install which displays installation progress. When calling this option via command line, replace "AppName" with the DARE Update installation format name which can be found in our [App catalog](https://dareupdate.co/).
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when using the `install-showProgress` action to perform an Application install which displays installation progress. When calling this option via command line, replace "AppIdentifier" with the App installation identifier which can be found in our [App catalog](https://dareupdate.co/).
 
 ### Force App Updates
 
@@ -33,6 +33,12 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 **Syntax**: `sudo dareupdate -u prompt`
 
 **Description**: This is the option called on a recurring basis (by default once every 15 minutes) by the scheduled cached update daemon located at `/Library/LaunchDaemons/com.dare.update.notifications.plist`. This option tells the agent to check for any pending cached updates. If the agent finds cached updates, it then checks the configured [run limitation preferences](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema#run-limitations), and if necessary prompts the user to install the pending cached updates. Using this option at the command line will simulate what happens when the daemon calls the option. This is a good way to test the scheduled updates workflow on-demand after configuring your desired [preferences](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences).
+
+### Prompt to Install Cached Updates and override limitations
+
+**Syntax**: `sudo dareupdate -u testPrompt`
+
+**Description**: This is identical to the `sudo dareupdate -u prompt` flag, with the exception that all run and elapsed time limitations will be ignored. If you are using the command line options to test DARE Update prompts, this flag is ideal as it can be used to repeatedly display the scheduled update prompts on-demand. 
 
 ### On-Demand Cached Update Grace Period Prompt
 
