@@ -1,6 +1,6 @@
 ## Silent Updates
 
-On an hourly basis, the DARE Update framework compares versions of installed software on client machines to the latest available versions in the cloud. When new updates are available, they are securely downloaded and cached locally, and subsequently the update framework attempts to update the software silently.
+By default, on an hourly basis, the DARE Update framework compares versions of installed software on client machines to the latest available versions in the cloud. When new updates are available, they are securely downloaded and cached locally, and subsequently the update framework attempts to update the software silently.
 
 Most Apps in our catalog can only be updated safely if they are not running. Providing that the Apps are not running, the update framework will update the software in the background without the user being interrupted. 
 
