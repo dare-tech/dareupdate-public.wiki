@@ -4,8 +4,6 @@
 
 **Description**: This log stores all information outputted by the DARE Update agent, from informational output to any errors encountered. Generally speaking, this should be the only log you need to refer to when troubleshooting. 
 
-The update framework has a separate dedicated log file which it writes all events to, however whenever the DARE Update agent runs an update or an install via the update framework, all relevant log information is collected from the update framework log and included in the agent log. This saves you from having to look through multiple logs when troubleshooting.
-
 The image below demonstrates log output that may be seen during a failed App install. The highlighted text is from the update framework log, everything else is output from the DARE Update agent.
 
 ![image](https://user-images.githubusercontent.com/67438911/220142018-c12a2f09-2246-4a84-b351-eb19f2457af9.png)
@@ -16,7 +14,7 @@ The log is stored in the `/var/log` directory to make it convenient to access vi
 
 **Path**: `/Library/Application Support/DARE/Logs/UpdateFramework.log`
 
-**Description**: The update framework is responsible for downloading, caching and installing updates. This occurs on a recurring hourly basis as well as when called upon by the DARE Update agent. You can use this log to view full verbose information relating to every action the update framework takes on an ongoing basis.
+**Description**: This log can be used to view full verbose information relating to every action the update framework takes on an ongoing basis. The main DARE Update log includes only the important aspects of this log relevant to installs and updates, but if you need to view the full unfiltered update framework log output this is where to find it.
 
 Errors, warnings etc are also outputted to their own dedicated logs (errors.log, warnings.log etc) to make different types of log messages easier to find, as opposed to filtering through the main update framework log.
 
