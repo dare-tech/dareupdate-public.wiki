@@ -14,7 +14,7 @@ The log is stored in the `/var/log` directory to make it convenient to access vi
 
 **Path**: `/Library/Application Support/DARE/Logs/UpdateFramework.log`
 
-**Description**: This log can be used to view full verbose information relating to every action the update framework takes on an ongoing basis. The main DARE Update log includes only the important aspects of this log relevant to installs and updates, but if you need to view the full unfiltered update framework log output this is where to find it.
+**Description**: This log can be used to view full verbose information relating to every action the update framework takes on an ongoing basis. The main DARE Update log includes only the important aspects of this log relevant to installs and updates, but if you need to view the full unfiltered update framework log output, this is where it can be found.
 
 Errors, warnings etc are also outputted to their own dedicated logs (errors.log, warnings.log etc) to make different types of log messages easier to find, as opposed to filtering through the main update framework log.
 
