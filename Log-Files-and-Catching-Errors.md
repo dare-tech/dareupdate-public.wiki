@@ -2,7 +2,9 @@
 
 **Path**: `/var/log/DAREUpdate.log`
 
-**Description**: This log stores all information outputted by the DARE Update agent, from informational output to any errors encountered. Generally speaking, this should be the only log you need to refer to when troubleshooting. 
+**Description**: This log stores all information outputted by the DARE Update agent, from informational output to any errors encountered. Generally speaking, this should be the only log you need to refer to when troubleshooting.
+
+Filtering through the log using `Error:` as the search term will display any historical errors outputted by DARE Update.
 
 The image below demonstrates log output that may be seen during a failed App install. The highlighted text is from the update framework log, everything else is output from the DARE Update agent.
 
@@ -17,6 +19,36 @@ The log is stored in the `/var/log` directory to make it convenient to access vi
 **Description**: This log can be used to view full verbose information relating to every action the update framework takes on an ongoing basis. The main DARE Update log includes only the important aspects of this log relevant to installs and updates, but if you need to view the full unfiltered update framework log output, this is where it can be found.
 
 Errors, warnings etc are also outputted to their own dedicated logs within the `/Library/Application Support/DARE/Logs/` directory (errors.log, warnings.log etc) to make different types of log messages easier to find, as opposed to filtering through the main update framework log.
+
+## Collecting Local Logs with Jamf Pro
+
+Jamf Pro customers can utilise the included [Collect Local Logs](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Collect%20Local%20Logs.sh) script to upload the DARE Update log files to the inventory record of any computers that are experiencing errors for analysis.
+
+Before proceeding, ensure you have added the [Collect Local Logs](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Collect%20Local%20Logs.sh) script to your Jamf Pro server by following the steps outlined in [this guide](https://github.com/dare-tech/dareupdate-public/wiki/Scripts).
+
+1. In Jamf Pro, navigate to **Settings > System > User accounts and groups** and click **New**<br><br><img width="704" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/200c0905-86a1-44e4-977b-8d7cbd421977"><br><br><img width="704" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/e077aa8c-4506-49d1-b75b-266d2fa2661e">
+
+2. Under the **Account** tab, assign a username, ensure the privilege set is **Custom** and set a strong password for the account.<br><br><img width="704" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/cf014497-38eb-486d-a899-6488c9b794f2">
+
+3. Under the **Privileges** tab, select **Jamf Pro Server Objects**, then assign **Create** and **Read** permissions for the **Computers** option. These are the only permissions required to upload the log files and for security reasons it is best practice to leave all other permissions unchecked. With the permissions assigned, click **Save**.<br><br><img width="824" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/2b880ed1-3aef-4c86-beb5-782eb19eeb54">
+ 
+4. In Jamf Pro, navigate to **Computers > Policies** and click **New**.
+
+5. In the **Options** tab, select the **General** payload and select your desired **Display Name** and select the **DARE Update Category**. Next, set your desired **Trigger** and **Execution Frequency**. In the below example, we are running a one-off policy at recurring check-in to collect logs, but you can select a different method such as **Self Service** on an ongoing basis if you prefer to have users manually submit logs when required.<br><br><img width="704" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/1b63664f-96d6-430b-8a80-6721ea4c12b4">
+
+6. Select the **Scripts** payload and click **Configure**, then locate and add the **DARE Update - Collect Local Logs** script.<br><br><img width="757" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/b965f429-2a3f-472b-a0da-bfa642e51838">
+
+7. Use the labelled parameters to add your Jamf Pro server URL, as well as the API username and password you created in step 2.<br><br><img width="528" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/b2b43824-31b7-4fd3-9b68-e5325d7c0b16">
+
+8. Click the **Scope** tab and select your desired target(s) for the log collection and click **Save**.<br><br><img width="712" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/ad19dc2b-1061-4176-8ffb-73dfd8653b1f">
+
+9. If you used **Recurring check-in** as the policy trigger, first wait for the computer(s) to check-in. After the policy has executed, navigate to **Computers** and use the search bar to locate the inventory record for the computer you targeted in the policy.<br><br><img width="895" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/9ed1048f-95f1-4fc4-adb0-950e5a55b72d">
+
+10. Select the computer record for the computer and under the **Inventory** tab, select the **Attachments** payload. A .zip file with the name prefix of **DAREUpdate-Logs** should be available for download which will include the date and time of the policy run. To download the file, simply click the file name within the Attachments payload.<br><br><img width="806" alt="image" src="https://github.com/admccarty/DARE-Update/assets/40456742/f05bdd37-1399-49bb-8c0b-91318774bd8a">
+
+
+
+
 
 ## User-facing Errors
 
@@ -81,6 +113,3 @@ With this Smart Group in place, you will be notified via email as soon as any er
 For support with any errors you encounter with DARE Update, raise a support ticket with our help desk by emailing helpdesk@dare.tech.
 
 To help us resolve your problem as quickly as possible, please provide as much error information as possible using the methods outlined above.
-
-
-
