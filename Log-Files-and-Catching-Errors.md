@@ -6,7 +6,7 @@
 
 Filtering through the log using `Error:` as the search term will display any historical errors outputted by DARE Update.
 
-The image below demonstrates log output that may be seen during a failed App install. The highlighted text is from the update framework log, everything else is output from the DARE Update agent.
+The image below demonstrates log output that may be seen during a failed App install.
 
 ![image](https://user-images.githubusercontent.com/67438911/220142018-c12a2f09-2246-4a84-b351-eb19f2457af9.png)
 
