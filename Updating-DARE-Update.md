@@ -6,7 +6,7 @@ When new major releases of DARE Update are available, customers are notified in 
 
 ## Updating Manually
 
-If you prefer to update DARE Update manually instead of allowing automatic updates, first please let us know by emailing helpdesk@dare.tech. We can then exclude you from automatic updates.
+If you prefer to update DARE Update manually instead of allowing automatic updates, you first need to disable automatic updates for DARE Update by unchecking the option for self updates under the General Options section of the [custom preferences profile](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences)
 
 **Manually Updating DARE Update**
 
