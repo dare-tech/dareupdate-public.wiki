@@ -42,7 +42,9 @@ Note: Throughout the JSON schema profile preferences, some preferences are confi
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you prefer to limit which Apps can be installed by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Installs list, the exclusion will override this setting
+**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you prefer to limit which Apps can be installed by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App.
+
+_Note: If you wish to allow installs for all Apps within the catalog with the exception of a select few Apps, skip configuring this setting and use the Excluded Installs setting. If you specify an App in this list which is also in the Excluded App Installs list, the exclusion will override this setting_
 
 In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed installs and any other App installs will not be allowed via DARE Update.
 
@@ -52,7 +54,9 @@ In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed i
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App which is also in the Allowed App Installs list, only the exclusion will be respected
+**Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App.
+
+_Note: If you wish to only allow updates for some specific Apps within our catalog, skip this setting and instead use the Allowed Updates setting to create your allowed update list. If you specify an App exclusion which is also in the Allowed Installs list, only the exclusion will be respected_
 
 In the below example, all Apps in the catalog can be installed by DARE Update with the exception of WhatsApp and Facebook Messenger.
 
@@ -62,7 +66,9 @@ In the below example, all Apps in the catalog can be installed by DARE Update wi
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you prefer to limit which Apps can be updated by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an App in this list which is also in the Excluded App Updates list, the exclusion will override this setting
+**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you prefer to limit which Apps can be updated by DARE Update, specify the Apps you wish to allow in this array. You can specify as many unique identifiers as you wish, using the App Catalog unique identifiers for each App.
+
+_Note: If you wish to allow updates for all Apps within the catalog with the exception of a select few Apps, skip configuring this setting and use the Excluded Updates setting. If you specify an App in this list which is also in the Excluded Updates list, the exclusion will override this setting_
 
 In the below example, DARE Update will only update Zoom, Google Chrome and Microsoft Excel and all other Apps will be ignored.
 
@@ -72,7 +78,9 @@ In the below example, DARE Update will only update Zoom, Google Chrome and Micro
 
 **Preference Dictionary:** General Options
 
-**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you wish to allow updates for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to allow in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App. Note: If you specify an exclusion App below which is also in the Allowed App Updates list, only the exclusion will be respected
+**Description:** By default, all Apps within the DARE Update App catalog will be updated if installed. If you wish to allow updates for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to allow in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App.
+
+_Note: If you wish to only allow updates for some specific Apps within our catalog, skip this setting and instead use the Allowed Updates setting to create your allowed update list. If you specify an exclusion App below which is also in the Allowed App Updates list, only the exclusion will be respected_
 
 In the below example, all Apps within the App catalog will be updated by DARE Update if installed, with the exception of Jamf Connect and Cato Client.
 
