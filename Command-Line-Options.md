@@ -14,13 +14,13 @@ A basic help page can be accessed by typing `dareupdate help` into the command l
 
 **Syntax**: `sudo dareupdate -i "AppIdentifier"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing a silent Application install. When calling this option via command line, replace "AppIdentifier" with the App installation identifier which can be found in our [App catalog](https://dareupdate.co/)
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when performing a silent Application install. When calling this option via command line, replace "AppIdentifier" with the App's Unique Identifier which can be found in our [App catalog](https://dareupdate.co/)
 
 ### Application Installs with Installation Progress
 
 **Syntax**: `sudo dareupdate -ip "AppIdentifier"`
 
-**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when using the `install-showProgress` action to perform an Application install which displays installation progress. When calling this option via command line, replace "AppIdentifier" with the App installation identifier which can be found in our [App catalog](https://dareupdate.co/).
+**Description**: This is the option utilised by the [DARE Update - Install or Update](https://github.com/dare-tech/dareupdate-public/blob/main/Scripts/DARE%20Update%20-%20Install%20or%20Update.sh) script when using the `install-showProgress` action to perform an Application install which displays installation progress. When calling this option via command line, replace "AppIdentifier" with the App's Unique Identifier which can be found in our [App catalog](https://dareupdate.co/).
 
 ### Recurring Run Mechanism
 
