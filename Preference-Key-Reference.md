@@ -2,13 +2,30 @@
 
 The below plist key reference is to be used for guidance when configuring custom DARE Update preferences when your MDM does not support JSON schema configuration profiles. If you are using Jamf Pro, use the [JSON Schema guide](https://github.com/dare-tech/dareupdate-public/wiki/Configuring-JSON-Schema) instead.
 
-The plist structure consists of two main preference dictionaries; the [Scheduled Updates](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) preferences and the [Forced Updates](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) preferences.
+The plist structure consists of three main preference dictionaries; the General Options, the [Scheduled Update](https://github.com/dare-tech/dareupdate-public/wiki/Scheduled-Updates) options and the [Forced Update](https://github.com/dare-tech/dareupdate-public/wiki/Forced-Updates) options.
 
 All preferences reside under the `com.dare.update.preferences` preference domain.
 
 We recommend referring to the included [template plist](https://github.com/dare-tech/dareupdate-public/blob/main/Configuration%20Profiles/PLIST%20Template/DARE%20Update%20Preferences%20Template.plist) to get a full understanding of the structure required when configuring the preferences, then use this guide to gain an understanding of the functionality each preference offers.
 
-## Scheduled Updates
+## General Options
+
+* **Dictionary**: GeneralOptions
+
+* **Description**: This is the key label for the General Options preference dictionary. The below keys are available to configure within this dictionary.
+
+| Key | Description | Example|
+| ----------- | ----------- | ----------- |
+| hourlyCheck | Determines whether DARE Update should check for updates and attempt to silently install them once every hour. Set this option as false to prevent DARE Update from checking for new updates once every hour (not recommended) | \<key\>hourlyCheck\</key\><br>\<true/\> |
+| updatePrompts | Determines whether DARE Update should prompt users to install pending cached updates on a recurring interval. Set this option as false to disable all recurring update prompts (not recommended) | \<key\>updatePrompts\</key\><br>\<true/\> |
+| autoUpdate | Determines whether DARE Update automatically updates itself when new major and point releases are available. Set this option as false if you prefer to manually update DARE Update | \<key\>autoUpdate\</key\><br>\<true/\> |
+| allowedAppInstalls | By default, all Apps within the DARE Update App catalog are available for installs. If you prefer to limit which Apps can be installed by DARE Update, specify the App identifiers in this array. You can specify as many unique identifiers as you wish, using the [App Catalog](https://dareupdate.co/) unique identifiers for each App.<br><br>_Note: If you specify an App in this list which is also in the Excluded App Installs list, the exclusion will override this setting_ | \<key\>allowedAppInstalls\</key\><br>\<array\><br>  \<string\>org.mozilla.firefox\</string\><br>  \<string\>com.brave.Browser\</string\><br>\</array\> |
+| excludedAppInstalls | By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique identifiers as you wish, using the [App Catalog](https://dareupdate.co/) unique identifiers for each App.<br><br>_Note: If you specify an exclusion App below which is also in the Allowed App Installs list, only the exclusion will be respected_ | \<key\>excludedAppInstalls\</key\><br>\<array\><br>  \<string\>org.mozilla.firefox\</string\><br>  \<string\>com.brave.Browser\</string\><br>\</array\> |
+| allowedAppUpdates | By default, all Apps within the DARE Update App catalog will be updated if installed. If you prefer to limit which Apps can be updated by DARE Update, specify the App identifiers in this array. You can specify as many unique identifiers as you wish, using the [App Catalog](https://dareupdate.co/) unique identifiers for each App.<br><br>_Note: If you specify an App in this list which is also in the Excluded App Updates list, the exclusion will override this setting_ | \<key\>allowedAppUpdates\</key\><br>\<array\><br>  \<string\>org.mozilla.firefox\</string\><br>  \<string\>com.brave.Browser\</string\><br>\</array\> |
+| excludedAppUpdates | By default, all Apps within the DARE Update App catalog will be updated if installed. If you wish to allow updates for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique identifiers as you wish, using the [App Catalog](https://dareupdate.co/) unique identifiers for each App.<br><br>_Note: If you specify an exclusion App below which is also in the Allowed App Updates list, only the exclusion will be respected_ | \<key\>excludedAppUpdates\</key\><br>\<array\><br>  \<string\>org.mozilla.firefox\</string\><br>  \<string\>com.brave.Browser\</string\><br>\</array\> |
+
+
+## Scheduled Update Options
 
 * **Dictionary**: ScheduledUpdates
 
@@ -141,7 +158,7 @@ _Note: When customising prompt sizes with vertical list mode set as the App List
 | updateProgressPrompt | Determines whether the update progress prompt is enabled, and if so, whether it is always on top during quit updates.<br><br>**Available Values:**<br><br>**noFocusPrompt** shows an update progress prompt, but ensures that other Apps can pull focus over the prompt.<br><br>**focusPrompt** ensures that the progress prompt pulls focus over any other running Application (not recommended)<br><br>**noPrompt** ensures no progress prompt is displayed unless the user attempts to launch an App that is being updated | \<key\> updateProgressPrompt\</key\><br>\<string\>noFocusPrompt\</string\> |
 | displayCompletePrompt | Determines whether a prompt is displayed to the user to inform them that the updates are complete. The prompt will inherit the same window position as the update progress prompt. The default value is true | \<key\>displayCompletePrompt\</key\><br>\<true/\> |
 
-## Forced Updates
+## Forced Update Options
 
 * **Dictionary**: ForcedUpdates
 
