@@ -15,11 +15,11 @@ Generally speaking, Apps such as web browsers, email clients and conferencing Ap
 
 On a regular daily interval, the DARE Update agent runs a scheduled cached update check. As part of this check, it reads the **com.dare.update.preferences** configuration profile settings and determines whether to prompt the user based on the configured run limitations. The run limitation option ensures users are only prompted on your desired recurring interval, e.g., once every day, once every week etc. For more information on configuring the preferences configuration profile, see the [custom preferences wiki](https://github.com/dare-tech/dareupdate-public/wiki/Customising-Update-Preferences).
 
-Although the majority of the Apps in our catalog can quit and update within the user session, there are a select few which require a Log Out in order to update. Apps which prompt for a restart, or Apps which are kept running by daemons and cannot be safely updated whilst running are examples of Apps that would cause the user to be prompted to Log Out as opposed to quitting the Apps. 
+Although the majority of the Apps in our catalog can quit and update within the user session, there are a select few which require a restart to update. For these Apps, DARE Update prompts the user to Log Out and the update will be performed over the login window prior to the device restarting to complete the update.
 
 To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dareupdate.co), and locate the **Logout Required** column.
 
-<img width="628" alt="image" src="https://user-images.githubusercontent.com/67438911/220640629-83869a61-2237-41fb-b9fa-3df8cb1e47cd.png">
+<img width="1151" alt="image" src="https://github.com/dare-tech/dareupdate-public/assets/67438911/0a113008-2d73-498b-b4b7-68efb89828a1">
 
 ## User Experience
 
@@ -38,7 +38,7 @@ To see which Apps require a Log Out, navigate to our online [Application Catalog
 * The below prompt shows the update progress prompt overlayed on the login window after the user selects Log Out on the previous prompt<br><br><img width="1238" alt="image" src="https://user-images.githubusercontent.com/67438911/220658254-d7a252dc-96fc-435c-8b52-f48823685d1b.png">
 
 * In this case DSS Player requires a restart, so the final step of the process is to restart the computer, after which the user can log back in and all Apps are up to date<br><br>
-<img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658528-e7e6db26-7abc-4827-9a58-957e32969c91.png"><br><br><img width="658" alt="image" src="https://user-images.githubusercontent.com/67438911/220658638-7ea25ef5-8408-4111-9f9a-2bc6853204b4.png">
+<img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658528-e7e6db26-7abc-4827-9a58-957e32969c91.png"><br><br><img width="378" alt="image" src="https://user-images.githubusercontent.com/67438911/220658638-7ea25ef5-8408-4111-9f9a-2bc6853204b4.png">
 
 
 
