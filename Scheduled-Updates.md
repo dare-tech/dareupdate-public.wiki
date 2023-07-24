@@ -19,7 +19,7 @@ Although the majority of the Apps in our catalog can quit and update within the 
 
 To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dareupdate.co), and locate the **Logout Required** column.
 
-<img width="1151" alt="image" src="https://github.com/dare-tech/dareupdate-public/assets/67438911/0a113008-2d73-498b-b4b7-68efb89828a1">
+<img width="1176" alt="image" src="https://github.com/dare-tech/dareupdate-public/assets/67438911/5aaf1046-f13f-4aa6-9ca6-e2423a2893a2">
 
 ## User Experience
 
