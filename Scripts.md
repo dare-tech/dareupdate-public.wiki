@@ -15,7 +15,7 @@ If you are a Jamf Pro customer, you can utilise this script to collect the DARE 
 
 ## Adding the Scripts to Jamf Pro
 
-1. Within your downloaded Github resources, navigate to the **Scripts** directory and open the **DARE Update - Post Install Configuration.sh** file with your preferred text editor, then copy the entire content of the file to your clipboard<br><br>![image](https://github.com/admccarty/DARE-Update/assets/40456742/5ec32f8d-218d-4837-b710-8426af5c5900)
+1. Within your downloaded Github resources, navigate to the **Scripts** directory and open the **DARE Update - Deployment and Config.sh** file with your preferred text editor, then copy the entire content of the file to your clipboard<br><br>![image](https://github.com/admccarty/DARE-Update/assets/40456742/5ec32f8d-218d-4837-b710-8426af5c5900)
 
 
 
