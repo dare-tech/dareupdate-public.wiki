@@ -56,7 +56,7 @@ In the below example, only Zoom, Google Chrome and Microsoft Excel are allowed i
 
 **Description:** By default, all Apps within the DARE Update App catalog are available for installs. If you wish to allow installs for all Apps in the catalog with the exception of only a few Apps, specify the Apps you wish to exclude in this array. You can specify as many unique App identifiers as you wish, using the App Catalog unique identifiers for each App.
 
-_Note: If you wish to only allow updates for some specific Apps within our catalog, skip this setting and instead use the Allowed Updates setting to create your allowed update list. If you specify an App exclusion which is also in the Allowed Installs list, only the exclusion will be respected_
+_Note: If you wish to only allow installs for some specific Apps within our catalog, skip this setting and instead use the Allowed Installs setting to create your allowed installations list. If you specify an App exclusion which is also in the Allowed Installs list, only the exclusion will be respected_
 
 In the below example, all Apps in the catalog can be installed by DARE Update with the exception of WhatsApp and Facebook Messenger.
 
