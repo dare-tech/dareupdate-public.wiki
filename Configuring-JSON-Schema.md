@@ -389,7 +389,7 @@ _Note: Apple Silicon Macs running prior to macOS 13 Ventura will not respect thi
 
 ![image](https://user-images.githubusercontent.com/67438911/213284529-15a6a491-4765-4383-8479-9ae867ee8323.png)
 
-Note: To see which Apps require a Log Out to update, refer to the **Logout Required** column in the [App Catalog](https://dareupdate.co).
+Note: To see which Apps require a Log Out to update, refer to the **Logout Required** column in the [App Catalog](https://dare.tech/zappl/#appcatalog).
 
 ## Quit Update Progress Position
 
