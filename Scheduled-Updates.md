@@ -17,7 +17,7 @@ On a regular daily interval, the DARE Update agent runs a scheduled cached updat
 
 Although the majority of the Apps in our catalog can quit and update within the user session, there are a select few which require a restart to update. For these Apps, DARE Update prompts the user to Log Out and the update will be performed over the login window prior to the device restarting to complete the update.
 
-To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dareupdate.co), and locate the **Logout Required** column.
+To see which Apps require a Log Out, navigate to our online [Application Catalog](https://dare.tech/zappl/#appcatalog), and locate the **Logout Required** column.
 
 <img width="1176" alt="image" src="https://github.com/dare-tech/dareupdate-public/assets/67438911/5aaf1046-f13f-4aa6-9ca6-e2423a2893a2">
 
