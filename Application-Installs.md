@@ -16,7 +16,7 @@ Replacing your existing App deployment policies in Jamf Pro with DARE Update pol
 4. Locate the **DARE Update - Install or Update** script and click **Add**<br><br>
 ![image](https://user-images.githubusercontent.com/67438911/212701410-ac55d24f-631e-455d-90c6-87ae10745554.png)
 
-5. Enter the **unique identifier** as the **Application Identifier** parameter value (The unique identifier can be found in the [App catalog](https://dareupdate.co)), then enter **install** as the **Action** parameter value for a silent install, or **install-showProgress** as the **Action** parameter value for an install with an installation progress prompt (useful for Jamf Self Service installs).<br><br><img width="750" alt="image" src="https://user-images.githubusercontent.com/67438911/235694030-bc1a340b-2b00-474e-8350-cc406f03fb54.png">
+5. Enter the **unique identifier** as the **Application Identifier** parameter value (The unique identifier can be found in the [App catalog](https://dare.tech/zappl/#appcatalog)), then enter **install** as the **Action** parameter value for a silent install, or **install-showProgress** as the **Action** parameter value for an install with an installation progress prompt (useful for Jamf Self Service installs).<br><br><img width="750" alt="image" src="https://user-images.githubusercontent.com/67438911/235694030-bc1a340b-2b00-474e-8350-cc406f03fb54.png">
 
 
 6. Navigate to the **Scope** tab, configure your desired scoping target for the Application install and click **Save**<br><br>
