@@ -1,6 +1,6 @@
 The final step of the deployment is optional, but is recommended if you wish to utilise the Patch Management overview in Jamf Pro to track versions of Applications that do not have patch titles available natively in Jamf Pro.
 
-There are a select few Applications in our App catalog that do not have patch titles natively available in Jamf Pro, but you can add in the DARE Update patch source to keep track of those titles. To see which Apps require the DARE Update patch source for version tracking, refer to the **Patch Title** column in the [App catalog](https://dareupdate.co). Apps marked as **Jamf** have titles natively available in Jamf, items marked as **DARE** require the DARE Update patch source for version tracking.
+There are a select few Applications in our App catalog that do not have patch titles natively available in Jamf Pro, but you can add in the DARE Update patch source to keep track of those titles. To see which Apps require the DARE Update patch source for version tracking, refer to the **Patch Title** column in the [App catalog](https://dare.tech/zappl/#appcatalog). Apps marked as **Jamf** have titles natively available in Jamf, items marked as **DARE** require the DARE Update patch source for version tracking.
 
 The DARE Update patch source is also useful for tracking which versions of DARE Update are running across your estate.
 
